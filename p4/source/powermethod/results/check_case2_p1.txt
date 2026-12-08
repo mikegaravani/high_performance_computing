@@ -1,0 +1,5 @@
+Doing 3000 power iterations on 37x37 matrix distributed row-wise over 1 processes...
+[Proc   0] Doing rows 0 to 36
+iteration / theta/ error:    0 /         1.00000 /     4.427896539037003e-16
+Power method: Converged in 1 iteration(s) to largest absolute eigenvalue theta = 1.000000 in 0.000006 second(s) time.
+### 1, 37, 0, 1.000000, 0.000006 ###

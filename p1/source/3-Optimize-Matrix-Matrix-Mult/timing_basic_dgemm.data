@@ -1,0 +1,34 @@
+# Description:	Naive, three-loop dgemm.
+
+Size:       31	Gflop/s:     8.46	Percentage:    8.26
+Size:       32	Gflop/s:     8.31	Percentage:    8.12
+Size:       96	Gflop/s:     5.98	Percentage:    5.84
+Size:       97	Gflop/s:     6.16	Percentage:    6.01
+Size:      127	Gflop/s:     5.56	Percentage:    5.43
+Size:      128	Gflop/s:     2.66	Percentage:    2.60
+Size:      129	Gflop/s:     5.65	Percentage:    5.51
+Size:      191	Gflop/s:     5.15	Percentage:    5.03
+Size:      192	Gflop/s:     2.88	Percentage:    2.81
+Size:      229	Gflop/s:     5.02	Percentage:    4.90
+Size:      255	Gflop/s:     4.95	Percentage:    4.84
+Size:      256	Gflop/s:     1.90	Percentage:    1.85
+Size:      257	Gflop/s:     4.99	Percentage:    4.87
+Size:      319	Gflop/s:     4.84	Percentage:    4.73
+Size:      320	Gflop/s:     2.43	Percentage:    2.37
+Size:      321	Gflop/s:     4.87	Percentage:    4.75
+Size:      417	Gflop/s:     4.75	Percentage:    4.64
+Size:      479	Gflop/s:     4.68	Percentage:    4.57
+Size:      480	Gflop/s:     3.81	Percentage:    3.72
+Size:      511	Gflop/s:     4.67	Percentage:    4.56
+Size:      512	Gflop/s:     0.34	Percentage:    0.33
+Size:      639	Gflop/s:     4.62	Percentage:    4.51
+Size:      640	Gflop/s:     2.52	Percentage:    2.46
+Size:      767	Gflop/s:     4.58	Percentage:    4.47
+Size:      768	Gflop/s:     1.80	Percentage:    1.76
+Size:      769	Gflop/s:     4.55	Percentage:    4.45
+Size:      800	Gflop/s:     3.88	Percentage:    3.79
+Size:      900	Gflop/s:     3.94	Percentage:    3.85
+Size:     1000	Gflop/s:     3.92	Percentage:    3.83
+Size:     1100	Gflop/s:     3.92	Percentage:    3.83
+Size:     1200	Gflop/s:     3.87	Percentage:    3.78
+# Average percentage of peak performance = 4.27395

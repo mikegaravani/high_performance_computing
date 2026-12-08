@@ -1,0 +1,10 @@
+[project]
+name = "hpc-project5"
+version = "0.1.0"
+description = "Project 5: Parallel Nonlinear PDE using MPI, and HPC with Python"
+requires-python = "==3.12.*"
+dependencies = [
+    "matplotlib>=3.9",
+    "mpi4py>=4.1",
+    "numpy>=2.0",
+]

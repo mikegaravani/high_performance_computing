@@ -1,0 +1,36 @@
+Running on node: node3.cluster.lan
+Allocated nodes: node3
+Job ID: 5831
+CPU affinity:
+pid 617786's current affinity list: 0-9,64-73
+Allocated CPUs:
+20
+CPU binding for an srun step:
+pid 617807's current affinity list: 0-9,64-73
+Running N=100000 with 1 threads
+N=100000 T=1: 0 seconds
+Running N=100000 with 2 threads
+N=100000 T=2: 0 seconds
+Running N=100000 with 4 threads
+N=100000 T=4: 0 seconds
+Running N=1000000 with 1 threads
+N=1000000 T=1: 1 seconds
+Running N=1000000 with 2 threads
+N=1000000 T=2: 0 seconds
+Running N=1000000 with 4 threads
+N=1000000 T=4: 0 seconds
+Running N=10000000 with 1 threads
+N=10000000 T=1: 5 seconds
+Running N=10000000 with 2 threads
+N=10000000 T=2: 2 seconds
+Running N=10000000 with 4 threads
+N=10000000 T=4: 3 seconds
+Running N=100000000 with 1 threads
+N=100000000 T=1: 41 seconds
+Running N=100000000 with 2 threads
+N=100000000 T=2: 27 seconds
+Running N=100000000 with 4 threads
+N=100000000 T=4: 28 seconds
+All experiments completed!
+Total execution time: 107 seconds
+Results saved in: job_5831/results.csv

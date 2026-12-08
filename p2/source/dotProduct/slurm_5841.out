@@ -1,0 +1,129 @@
+====================================
+Running N=100000 with T=1
+====================================
+N=100000 T=1: 0 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619023]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+
+====================================
+Running N=100000 with T=2
+====================================
+N=100000 T=2: 0 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619054]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7f4270a317c0 affinity 0,64
+level 1 thread 0x7f42703ff640 affinity 1,65
+
+====================================
+Running N=100000 with T=4
+====================================
+N=100000 T=4: 0 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619086]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7fd6af6527c0 affinity 0,64
+level 1 thread 0x7fd6aef3b640 affinity 1,65
+level 1 thread 0x7fd6ae73a640 affinity 2,66
+level 1 thread 0x7fd6adf39640 affinity 3,67
+
+====================================
+Running N=1000000 with T=1
+====================================
+N=1000000 T=1: 1 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619120]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+
+====================================
+Running N=1000000 with T=2
+====================================
+N=1000000 T=2: 0 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619150]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7fcdd324a7c0 affinity 0,64
+level 1 thread 0x7fcdd1cbb640 affinity 1,65
+
+====================================
+Running N=1000000 with T=4
+====================================
+N=1000000 T=4: 0 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619183]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7fde246407c0 affinity 0,64
+level 1 thread 0x7fde230bb640 affinity 1,65
+level 1 thread 0x7fde228ba640 affinity 2,66
+level 1 thread 0x7fde220b9640 affinity 3,67
+
+====================================
+Running N=10000000 with T=1
+====================================
+N=10000000 T=1: 5 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619216]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+
+====================================
+Running N=10000000 with T=2
+====================================
+N=10000000 T=2: 2 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619250]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7f32becbf7c0 affinity 0,64
+level 1 thread 0x7f32b4d67640 affinity 1,65
+
+====================================
+Running N=10000000 with T=4
+====================================
+N=10000000 T=4: 3 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619281]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7fcda28347c0 affinity 0,64
+level 1 thread 0x7fcd98967640 affinity 1,65
+level 1 thread 0x7fcd98166640 affinity 2,66
+level 1 thread 0x7fcd97965640 affinity 3,67
+
+====================================
+Running N=100000000 with T=1
+====================================
+N=100000000 T=1: 40 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619314]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+
+====================================
+Running N=100000000 with T=2
+====================================
+N=100000000 T=2: 28 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619345]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7f6cafc437c0 affinity 0,64
+level 1 thread 0x7f6c5001d640 affinity 1,65
+
+====================================
+Running N=100000000 with T=4
+====================================
+N=100000000 T=4: 20 seconds
+OpenMP / Slurm affinity diagnostics:
+cpu-bind=MASK - node3, task  0  0 [619376]: mask 0x3ff00000000000003ff set
+  OMP_AFFINITY_FORMAT = 'level %L thread %i affinity %A'
+level 1 thread 0x7f2d284657c0 affinity 0,64
+level 1 thread 0x7f2cc881d640 affinity 1,65
+level 1 thread 0x7f2cc801c640 affinity 2,66
+level 1 thread 0x7f2cc781b640 affinity 3,67
+
+====================================
+ALL EXPERIMENTS COMPLETED
+====================================
+Total execution time: 99 seconds
+Results: job_5841/results.csv
+System info: job_5841/system_info.txt
+
+SLURM ACCOUNTING:
+Done.

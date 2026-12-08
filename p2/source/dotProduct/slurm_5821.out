@@ -1,0 +1,72 @@
+Running on node: node3.cluster.lan
+Allocated nodes: node3
+Job ID: 5821
+CPU affinity:
+pid 616330's current affinity list: 0-9,64-73
+Allocated CPUs:
+20
+CPU binding for an srun step:
+pid 616351's current affinity list: 0-9,64-73
+Running N=100000 with 1 threads
+N=100000 T=1: 0 seconds
+Running N=100000 with 2 threads
+N=100000 T=2: 0 seconds
+Running N=100000 with 4 threads
+N=100000 T=4: 0 seconds
+Running N=100000 with 8 threads
+N=100000 T=8: 0 seconds
+Running N=100000 with 16 threads
+N=100000 T=16: 0 seconds
+Running N=100000 with 20 threads
+N=100000 T=20: 1 seconds
+Running N=1000000 with 1 threads
+N=1000000 T=1: 0 seconds
+Running N=1000000 with 2 threads
+N=1000000 T=2: 0 seconds
+Running N=1000000 with 4 threads
+N=1000000 T=4: 1 seconds
+Running N=1000000 with 8 threads
+N=1000000 T=8: 0 seconds
+Running N=1000000 with 16 threads
+N=1000000 T=16: 1 seconds
+Running N=1000000 with 20 threads
+N=1000000 T=20: 0 seconds
+Running N=10000000 with 1 threads
+N=10000000 T=1: 4 seconds
+Running N=10000000 with 2 threads
+N=10000000 T=2: 3 seconds
+Running N=10000000 with 4 threads
+N=10000000 T=4: 3 seconds
+Running N=10000000 with 8 threads
+N=10000000 T=8: 2 seconds
+Running N=10000000 with 16 threads
+N=10000000 T=16: 3 seconds
+Running N=10000000 with 20 threads
+N=10000000 T=20: 3 seconds
+Running N=100000000 with 1 threads
+N=100000000 T=1: 41 seconds
+Running N=100000000 with 2 threads
+N=100000000 T=2: 27 seconds
+Running N=100000000 with 4 threads
+N=100000000 T=4: 28 seconds
+Running N=100000000 with 8 threads
+N=100000000 T=8: 27 seconds
+Running N=100000000 with 16 threads
+N=100000000 T=16: 28 seconds
+Running N=100000000 with 20 threads
+N=100000000 T=20: 27 seconds
+Running N=1000000000 with 1 threads
+N=1000000000 T=1: 408 seconds
+Running N=1000000000 with 2 threads
+N=1000000000 T=2: 272 seconds
+Running N=1000000000 with 4 threads
+N=1000000000 T=4: 273 seconds
+Running N=1000000000 with 8 threads
+N=1000000000 T=8: 273 seconds
+Running N=1000000000 with 16 threads
+N=1000000000 T=16: 272 seconds
+Running N=1000000000 with 20 threads
+N=1000000000 T=20: 273 seconds
+All experiments completed!
+Total execution time: 1970 seconds
+Results saved in: job_5821/results.csv

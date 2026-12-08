@@ -1,0 +1,25 @@
+Currently Loaded Modulefiles:
+ 1) gcc/16.1.0  
+rm -f *.o hist_seq hist_omp *.data
+g++ -c -O3 -fopenmp hist_seq.cpp
+g++ -c -O3 -fopenmp walltime.c
+g++ -O3 -fopenmp hist_seq.o walltime.o -o hist_seq
+g++ -c -O3 -fopenmp hist_omp.cpp
+g++ -O3 -fopenmp hist_omp.o walltime.o -o hist_omp
+dist[0]=74
+dist[1]=3313
+dist[2]=85264
+dist[3]=1262341
+dist[4]=10875557
+dist[5]=54587883
+dist[6]=159821447
+dist[7]=273373369
+dist[8]=273376002
+dist[9]=159810440
+dist[10]=54582860
+dist[11]=10871600
+dist[12]=1261655
+dist[13]=84819
+dist[14]=3296
+dist[15]=80
+Time: 0.473129 sec

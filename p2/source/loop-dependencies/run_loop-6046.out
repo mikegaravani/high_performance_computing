@@ -1,0 +1,23 @@
+cc -c -O3 recur_seq.c
+cc -c walltime.c
+cc -O3 recur_seq.o walltime.o -lm -o recur_seq
+cc -O3 -fopenmp recur_omp.c walltime.o -lm -o recur_omp
+Sequential RunTime:  1.900720 seconds
+Final Result Sn   :  485165097.62511122 
+Result ||opt||^2_2 :  5884629305179574.000000
+
+Schedule: static
+Parallel RunTime  :  0.614088 seconds
+Final Result Sn   :  485165097.62503725 
+Result ||opt||^2_2 :  5884629305179456.000000
+
+Schedule: dynamic
+Parallel RunTime  :  0.788831 seconds
+Final Result Sn   :  485165097.62503725 
+Result ||opt||^2_2 :  5884629305179456.000000
+
+Schedule: guided
+Parallel RunTime  :  0.598416 seconds
+Final Result Sn   :  485165097.62503725 
+Result ||opt||^2_2 :  5884629305179456.000000
+

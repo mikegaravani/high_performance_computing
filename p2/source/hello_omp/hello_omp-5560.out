@@ -1,0 +1,20 @@
+Currently Loaded Modulefiles:
+ 1) gcc/16.1.0  
+rm -f hello_omp
+g++ -fopenmp hello_omp.cpp -o hello_omp
+Running with OMP_NUM_THREADS=1
+OpenMP threads=1
+Running with OMP_NUM_THREADS=2
+OpenMP threads=2
+Running with OMP_NUM_THREADS=4
+OpenMP threads=4
+Running with OMP_NUM_THREADS=8
+OpenMP threads=8
+Running with OMP_NUM_THREADS=16
+OpenMP threads=16
+Running with OMP_NUM_THREADS=32
+OpenMP threads=32
+Running with OMP_NUM_THREADS=64
+OpenMP threads=64
+Running with OMP_NUM_THREADS=128
+OpenMP threads=128

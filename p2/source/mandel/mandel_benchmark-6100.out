@@ -1,0 +1,93 @@
+==== Sequential: 512 x 512 ====
+Total time:                 1.06415 seconds
+Image size:                 512 x 512 = 262144 Pixels
+Total number of iterations: 506263681
+Avg. time per pixel:        4.05939e-06 seconds
+Avg. time per iteration:    2.10196e-09 seconds
+Iterations/second:          4.75747e+08
+MFlop/s:                    3805.97
+
+==== Sequential: 1024 x 1024 ====
+Total time:                 4.25478 seconds
+Image size:                 1024 x 1024 = 1048576 Pixels
+Total number of iterations: 2023827435
+Avg. time per pixel:        4.05767e-06 seconds
+Avg. time per iteration:    2.10234e-09 seconds
+Iterations/second:          4.7566e+08
+MFlop/s:                    3805.28
+
+==== Sequential: 2048 x 2048 ====
+Total time:                 17.0031 seconds
+Image size:                 2048 x 2048 = 4194304 Pixels
+Total number of iterations: 8088425031
+Avg. time per pixel:        4.05385e-06 seconds
+Avg. time per iteration:    2.10215e-09 seconds
+Iterations/second:          4.75704e+08
+MFlop/s:                    3805.63
+
+==== Sequential: 4096 x 4096 ====
+Total time:                 68.1083 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        4.05957e-06 seconds
+Avg. time per iteration:    2.10564e-09 seconds
+Iterations/second:          4.74915e+08
+MFlop/s:                    3799.32
+
+==== OpenMP: 4096 x 4096, 1 thread(s) ====
+Total time:                 68.5979 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        4.08875e-06 seconds
+Avg. time per iteration:    2.12078e-09 seconds
+Iterations/second:          4.71526e+08
+MFlop/s:                    3772.2
+
+==== OpenMP: 4096 x 4096, 2 thread(s) ====
+Total time:                 33.6884 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        2.00798e-06 seconds
+Avg. time per iteration:    1.04151e-09 seconds
+Iterations/second:          9.60144e+08
+MFlop/s:                    7681.15
+
+==== OpenMP: 4096 x 4096, 4 thread(s) ====
+Total time:                 16.8457 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        1.00408e-06 seconds
+Avg. time per iteration:    5.20801e-10 seconds
+Iterations/second:          1.92012e+09
+MFlop/s:                    15361
+
+==== OpenMP: 4096 x 4096, 8 thread(s) ====
+Total time:                 8.4238 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        5.02098e-07 seconds
+Avg. time per iteration:    2.6043e-10 seconds
+Iterations/second:          3.8398e+09
+MFlop/s:                    30718.4
+
+==== OpenMP: 4096 x 4096, 16 thread(s) ====
+Total time:                 4.64817 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        2.77053e-07 seconds
+Avg. time per iteration:    1.43703e-10 seconds
+Iterations/second:          6.95879e+09
+MFlop/s:                    55670.3
+
+==== OpenMP: 4096 x 4096, 20 thread(s) ====
+Total time:                 3.8523 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        2.29615e-07 seconds
+Avg. time per iteration:    1.19098e-10 seconds
+Iterations/second:          8.39645e+09
+MFlop/s:                    67171.6
+
+==== All 10 benchmark runs finished ====
+CSV: /home/garavm/p2_source/mandel/mandel_results-6100.csv
+Matplotlib is not installed here; plot the saved CSV separately.

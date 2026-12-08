@@ -1,0 +1,1923 @@
+make: Nothing to be done for 'all'.
+node8.cluster.lan
+STRONG n=64 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0125731 seconds
+1007 conjugate gradient iterations, at rate of 80091.6 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0125731 ###
+Goodbye!
+STRONG n=64 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0125961 seconds
+1007 conjugate gradient iterations, at rate of 79945.2 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0125961 ###
+Goodbye!
+STRONG n=64 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0132571 seconds
+1007 conjugate gradient iterations, at rate of 75959.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0132571 ###
+Goodbye!
+STRONG n=64 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00679364 seconds
+1007 conjugate gradient iterations, at rate of 148227 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.00679364 ###
+Goodbye!
+STRONG n=64 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00707129 seconds
+1007 conjugate gradient iterations, at rate of 142407 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.00707129 ###
+Goodbye!
+STRONG n=64 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00704732 seconds
+1007 conjugate gradient iterations, at rate of 142891 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.00704732 ###
+Goodbye!
+STRONG n=64 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00453928 seconds
+1007 conjugate gradient iterations, at rate of 221841 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.00453928 ###
+Goodbye!
+STRONG n=64 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00455629 seconds
+1007 conjugate gradient iterations, at rate of 221013 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.00455629 ###
+Goodbye!
+STRONG n=64 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00462227 seconds
+1007 conjugate gradient iterations, at rate of 217858 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.00462227 ###
+Goodbye!
+STRONG n=64 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00365381 seconds
+1007 conjugate gradient iterations, at rate of 275603 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.00365381 ###
+Goodbye!
+STRONG n=64 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00369431 seconds
+1007 conjugate gradient iterations, at rate of 272581 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.00369431 ###
+Goodbye!
+STRONG n=64 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00370111 seconds
+1007 conjugate gradient iterations, at rate of 272081 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.00370111 ###
+Goodbye!
+STRONG n=64 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00630345 seconds
+1007 conjugate gradient iterations, at rate of 159754 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.00630345 ###
+Goodbye!
+STRONG n=64 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00637462 seconds
+1007 conjugate gradient iterations, at rate of 157970 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.00637462 ###
+Goodbye!
+STRONG n=64 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.00625744 seconds
+1007 conjugate gradient iterations, at rate of 160928 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.00625744 ###
+Goodbye!
+STRONG n=128 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0688018 seconds
+1513 conjugate gradient iterations, at rate of 21990.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.0688018 ###
+Goodbye!
+STRONG n=128 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0693055 seconds
+1513 conjugate gradient iterations, at rate of 21830.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.0693055 ###
+Goodbye!
+STRONG n=128 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0698506 seconds
+1513 conjugate gradient iterations, at rate of 21660.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.0698506 ###
+Goodbye!
+STRONG n=128 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0349178 seconds
+1512 conjugate gradient iterations, at rate of 43301.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.0349178 ###
+Goodbye!
+STRONG n=128 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0355232 seconds
+1512 conjugate gradient iterations, at rate of 42563.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.0355232 ###
+Goodbye!
+STRONG n=128 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0358596 seconds
+1512 conjugate gradient iterations, at rate of 42164.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.0358596 ###
+Goodbye!
+STRONG n=128 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0204143 seconds
+1513 conjugate gradient iterations, at rate of 74114.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0204143 ###
+Goodbye!
+STRONG n=128 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.020144 seconds
+1513 conjugate gradient iterations, at rate of 75109.3 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.020144 ###
+Goodbye!
+STRONG n=128 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0195422 seconds
+1513 conjugate gradient iterations, at rate of 77422.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0195422 ###
+Goodbye!
+STRONG n=128 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0115458 seconds
+1514 conjugate gradient iterations, at rate of 131130 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1514, 300, 0.0115458 ###
+Goodbye!
+STRONG n=128 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0115546 seconds
+1514 conjugate gradient iterations, at rate of 131030 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1514, 300, 0.0115546 ###
+Goodbye!
+STRONG n=128 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0114554 seconds
+1514 conjugate gradient iterations, at rate of 132165 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1514, 300, 0.0114554 ###
+Goodbye!
+STRONG n=128 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0118906 seconds
+1513 conjugate gradient iterations, at rate of 127243 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1513, 300, 0.0118906 ###
+Goodbye!
+STRONG n=128 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.011923 seconds
+1513 conjugate gradient iterations, at rate of 126898 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1513, 300, 0.011923 ###
+Goodbye!
+STRONG n=128 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0119763 seconds
+1513 conjugate gradient iterations, at rate of 126333 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1513, 300, 0.0119763 ###
+Goodbye!
+STRONG n=256 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.472574 seconds
+2782 conjugate gradient iterations, at rate of 5886.91 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.472574 ###
+Goodbye!
+STRONG n=256 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.465782 seconds
+2782 conjugate gradient iterations, at rate of 5972.76 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.465782 ###
+Goodbye!
+STRONG n=256 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.447003 seconds
+2782 conjugate gradient iterations, at rate of 6223.67 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.447003 ###
+Goodbye!
+STRONG n=256 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.242337 seconds
+2783 conjugate gradient iterations, at rate of 11484 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.242337 ###
+Goodbye!
+STRONG n=256 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.244754 seconds
+2783 conjugate gradient iterations, at rate of 11370.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.244754 ###
+Goodbye!
+STRONG n=256 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.245919 seconds
+2783 conjugate gradient iterations, at rate of 11316.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.245919 ###
+Goodbye!
+STRONG n=256 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.13121 seconds
+2785 conjugate gradient iterations, at rate of 21225.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.13121 ###
+Goodbye!
+STRONG n=256 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.131886 seconds
+2785 conjugate gradient iterations, at rate of 21116.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.131886 ###
+Goodbye!
+STRONG n=256 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.129457 seconds
+2785 conjugate gradient iterations, at rate of 21513 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.129457 ###
+Goodbye!
+STRONG n=256 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0725893 seconds
+2784 conjugate gradient iterations, at rate of 38352.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2784, 300, 0.0725893 ###
+Goodbye!
+STRONG n=256 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0727252 seconds
+2784 conjugate gradient iterations, at rate of 38281.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2784, 300, 0.0727252 ###
+Goodbye!
+STRONG n=256 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0723842 seconds
+2784 conjugate gradient iterations, at rate of 38461.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2784, 300, 0.0723842 ###
+Goodbye!
+STRONG n=256 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0446388 seconds
+2786 conjugate gradient iterations, at rate of 62412.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0446388 ###
+Goodbye!
+STRONG n=256 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0457446 seconds
+2786 conjugate gradient iterations, at rate of 60903.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0457446 ###
+Goodbye!
+STRONG n=256 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0445538 seconds
+2786 conjugate gradient iterations, at rate of 62531.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0445538 ###
+Goodbye!
+STRONG n=512 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.30007 seconds
+5367 conjugate gradient iterations, at rate of 1626.33 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 3.30007 ###
+Goodbye!
+STRONG n=512 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.33791 seconds
+5367 conjugate gradient iterations, at rate of 1607.89 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 3.33791 ###
+Goodbye!
+STRONG n=512 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.33034 seconds
+5367 conjugate gradient iterations, at rate of 1611.55 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 3.33034 ###
+Goodbye!
+STRONG n=512 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.74776 seconds
+5362 conjugate gradient iterations, at rate of 3067.93 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 1.74776 ###
+Goodbye!
+STRONG n=512 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.76875 seconds
+5362 conjugate gradient iterations, at rate of 3031.52 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 1.76875 ###
+Goodbye!
+STRONG n=512 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.78074 seconds
+5362 conjugate gradient iterations, at rate of 3011.12 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 1.78074 ###
+Goodbye!
+STRONG n=512 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.883567 seconds
+5359 conjugate gradient iterations, at rate of 6065.18 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.883567 ###
+Goodbye!
+STRONG n=512 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.884202 seconds
+5359 conjugate gradient iterations, at rate of 6060.83 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.884202 ###
+Goodbye!
+STRONG n=512 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.88068 seconds
+5359 conjugate gradient iterations, at rate of 6085.07 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.88068 ###
+Goodbye!
+STRONG n=512 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.52071 seconds
+5362 conjugate gradient iterations, at rate of 10297.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5362, 300, 0.52071 ###
+Goodbye!
+STRONG n=512 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.520733 seconds
+5362 conjugate gradient iterations, at rate of 10297 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5362, 300, 0.520733 ###
+Goodbye!
+STRONG n=512 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.516502 seconds
+5362 conjugate gradient iterations, at rate of 10381.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5362, 300, 0.516502 ###
+Goodbye!
+STRONG n=512 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.297212 seconds
+5366 conjugate gradient iterations, at rate of 18054.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.297212 ###
+Goodbye!
+STRONG n=512 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.2936 seconds
+5366 conjugate gradient iterations, at rate of 18276.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.2936 ###
+Goodbye!
+STRONG n=512 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.293438 seconds
+5366 conjugate gradient iterations, at rate of 18286.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.293438 ###
+Goodbye!
+STRONG n=1024 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 32.792 seconds
+10543 conjugate gradient iterations, at rate of 321.512 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 32.792 ###
+Goodbye!
+STRONG n=1024 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 32.9568 seconds
+10543 conjugate gradient iterations, at rate of 319.904 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 32.9568 ###
+Goodbye!
+STRONG n=1024 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 32.6241 seconds
+10543 conjugate gradient iterations, at rate of 323.166 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 32.6241 ###
+Goodbye!
+STRONG n=1024 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 18.2732 seconds
+10476 conjugate gradient iterations, at rate of 573.297 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 18.2732 ###
+Goodbye!
+STRONG n=1024 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 18.7415 seconds
+10476 conjugate gradient iterations, at rate of 558.972 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 18.7415 ###
+Goodbye!
+STRONG n=1024 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 19.1833 seconds
+10476 conjugate gradient iterations, at rate of 546.099 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 19.1833 ###
+Goodbye!
+STRONG n=1024 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 13.2356 seconds
+10529 conjugate gradient iterations, at rate of 795.504 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10529, 305, 13.2356 ###
+Goodbye!
+STRONG n=1024 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 13.6451 seconds
+10529 conjugate gradient iterations, at rate of 771.63 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10529, 305, 13.6451 ###
+Goodbye!
+STRONG n=1024 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 13.268 seconds
+10529 conjugate gradient iterations, at rate of 793.566 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10529, 305, 13.268 ###
+Goodbye!
+STRONG n=1024 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 10.1455 seconds
+10497 conjugate gradient iterations, at rate of 1034.65 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10497, 303, 10.1455 ###
+Goodbye!
+STRONG n=1024 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 10.0679 seconds
+10497 conjugate gradient iterations, at rate of 1042.62 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10497, 303, 10.0679 ###
+Goodbye!
+STRONG n=1024 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 10.1837 seconds
+10497 conjugate gradient iterations, at rate of 1030.77 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10497, 303, 10.1837 ###
+Goodbye!
+STRONG n=1024 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.43844 seconds
+10505 conjugate gradient iterations, at rate of 4308.09 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.43844 ###
+Goodbye!
+STRONG n=1024 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.45072 seconds
+10505 conjugate gradient iterations, at rate of 4286.5 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.45072 ###
+Goodbye!
+STRONG n=1024 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.43362 seconds
+10505 conjugate gradient iterations, at rate of 4316.62 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.43362 ###
+Goodbye!
+WEAK base=64 n=64 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0124696 seconds
+1007 conjugate gradient iterations, at rate of 80756.6 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0124696 ###
+Goodbye!
+WEAK base=64 n=64 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0123793 seconds
+1007 conjugate gradient iterations, at rate of 81345.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0123793 ###
+Goodbye!
+WEAK base=64 n=64 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0121059 seconds
+1007 conjugate gradient iterations, at rate of 83182.8 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0121059 ###
+Goodbye!
+WEAK base=64 n=91 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0146265 seconds
+1185 conjugate gradient iterations, at rate of 81017.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1185, 300, 0.0146265 ###
+Goodbye!
+WEAK base=64 n=91 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0144192 seconds
+1185 conjugate gradient iterations, at rate of 82181.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1185, 300, 0.0144192 ###
+Goodbye!
+WEAK base=64 n=91 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0142363 seconds
+1185 conjugate gradient iterations, at rate of 83238.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1185, 300, 0.0142363 ###
+Goodbye!
+WEAK base=64 n=128 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0196802 seconds
+1513 conjugate gradient iterations, at rate of 76879.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0196802 ###
+Goodbye!
+WEAK base=64 n=128 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0199881 seconds
+1513 conjugate gradient iterations, at rate of 75695 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0199881 ###
+Goodbye!
+WEAK base=64 n=128 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0196356 seconds
+1513 conjugate gradient iterations, at rate of 77054 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0196356 ###
+Goodbye!
+WEAK base=64 n=181 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.02503 seconds
+2036 conjugate gradient iterations, at rate of 81342.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2036, 300, 0.02503 ###
+Goodbye!
+WEAK base=64 n=181 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0250305 seconds
+2036 conjugate gradient iterations, at rate of 81340.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2036, 300, 0.0250305 ###
+Goodbye!
+WEAK base=64 n=181 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0252579 seconds
+2036 conjugate gradient iterations, at rate of 80608.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2036, 300, 0.0252579 ###
+Goodbye!
+WEAK base=64 n=256 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0445552 seconds
+2786 conjugate gradient iterations, at rate of 62529.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0445552 ###
+Goodbye!
+WEAK base=64 n=256 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0447496 seconds
+2786 conjugate gradient iterations, at rate of 62257.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0447496 ###
+Goodbye!
+WEAK base=64 n=256 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0447869 seconds
+2786 conjugate gradient iterations, at rate of 62205.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.0447869 ###
+Goodbye!
+WEAK base=128 n=128 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0686839 seconds
+1513 conjugate gradient iterations, at rate of 22028.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.0686839 ###
+Goodbye!
+WEAK base=128 n=128 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.068766 seconds
+1513 conjugate gradient iterations, at rate of 22002.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.068766 ###
+Goodbye!
+WEAK base=128 n=128 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0687263 seconds
+1513 conjugate gradient iterations, at rate of 22014.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.0687263 ###
+Goodbye!
+WEAK base=128 n=181 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0837629 seconds
+2038 conjugate gradient iterations, at rate of 24330.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2038, 300, 0.0837629 ###
+Goodbye!
+WEAK base=128 n=181 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0838932 seconds
+2038 conjugate gradient iterations, at rate of 24292.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2038, 300, 0.0838932 ###
+Goodbye!
+WEAK base=128 n=181 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.084306 seconds
+2038 conjugate gradient iterations, at rate of 24173.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2038, 300, 0.084306 ###
+Goodbye!
+WEAK base=128 n=256 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.130177 seconds
+2785 conjugate gradient iterations, at rate of 21393.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.130177 ###
+Goodbye!
+WEAK base=128 n=256 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.124158 seconds
+2785 conjugate gradient iterations, at rate of 22431.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.124158 ###
+Goodbye!
+WEAK base=128 n=256 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.125471 seconds
+2785 conjugate gradient iterations, at rate of 22196.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.125471 ###
+Goodbye!
+WEAK base=128 n=362 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.157543 seconds
+3852 conjugate gradient iterations, at rate of 24450.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3852, 300, 0.157543 ###
+Goodbye!
+WEAK base=128 n=362 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.157416 seconds
+3852 conjugate gradient iterations, at rate of 24470.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3852, 300, 0.157416 ###
+Goodbye!
+WEAK base=128 n=362 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.15869 seconds
+3852 conjugate gradient iterations, at rate of 24273.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3852, 300, 0.15869 ###
+Goodbye!
+WEAK base=128 n=512 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.297768 seconds
+5366 conjugate gradient iterations, at rate of 18020.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.297768 ###
+Goodbye!
+WEAK base=128 n=512 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.295563 seconds
+5366 conjugate gradient iterations, at rate of 18155.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.295563 ###
+Goodbye!
+WEAK base=128 n=512 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.293206 seconds
+5366 conjugate gradient iterations, at rate of 18301.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5366, 300, 0.293206 ###
+Goodbye!
+WEAK base=256 n=256 processes=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.466511 seconds
+2782 conjugate gradient iterations, at rate of 5963.42 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.466511 ###
+Goodbye!
+WEAK base=256 n=256 processes=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.444613 seconds
+2782 conjugate gradient iterations, at rate of 6257.13 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.444613 ###
+Goodbye!
+WEAK base=256 n=256 processes=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 1
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.444337 seconds
+2782 conjugate gradient iterations, at rate of 6261.02 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.444337 ###
+Goodbye!
+WEAK base=256 n=362 processes=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.629009 seconds
+3857 conjugate gradient iterations, at rate of 6131.87 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.629009 ###
+Goodbye!
+WEAK base=256 n=362 processes=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.606106 seconds
+3857 conjugate gradient iterations, at rate of 6363.57 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.606106 ###
+Goodbye!
+WEAK base=256 n=362 processes=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 2
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.618627 seconds
+3857 conjugate gradient iterations, at rate of 6234.78 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.618627 ###
+Goodbye!
+WEAK base=256 n=512 processes=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.881827 seconds
+5359 conjugate gradient iterations, at rate of 6077.16 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.881827 ###
+Goodbye!
+WEAK base=256 n=512 processes=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.883421 seconds
+5359 conjugate gradient iterations, at rate of 6066.19 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.883421 ###
+Goodbye!
+WEAK base=256 n=512 processes=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 4
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.892525 seconds
+5359 conjugate gradient iterations, at rate of 6004.31 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 0.892525 ###
+Goodbye!
+WEAK base=256 n=724 processes=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.53216 seconds
+7491 conjugate gradient iterations, at rate of 4889.16 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7491, 301, 1.53216 ###
+Goodbye!
+WEAK base=256 n=724 processes=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.53649 seconds
+7491 conjugate gradient iterations, at rate of 4875.41 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7491, 301, 1.53649 ###
+Goodbye!
+WEAK base=256 n=724 processes=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 8
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.53217 seconds
+7491 conjugate gradient iterations, at rate of 4889.15 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7491, 301, 1.53217 ###
+Goodbye!
+WEAK base=256 n=1024 processes=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.37766 seconds
+10505 conjugate gradient iterations, at rate of 4418.2 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.37766 ###
+Goodbye!
+WEAK base=256 n=1024 processes=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.42811 seconds
+10505 conjugate gradient iterations, at rate of 4326.41 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.42811 ###
+Goodbye!
+WEAK base=256 n=1024 processes=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ MPI!!
+processes :: 16
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.40969 seconds
+10505 conjugate gradient iterations, at rate of 4359.48 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10505, 303, 2.40969 ###
+Goodbye!
+All benchmark runs finished.

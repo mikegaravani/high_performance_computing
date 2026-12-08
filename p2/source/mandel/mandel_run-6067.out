@@ -1,0 +1,25 @@
+gcc -c -O3  mandel_seq.c
+gcc -c -O3  pngwriter.c
+gcc -c -O3  walltime.c
+gcc -O3  mandel_seq.o pngwriter.o walltime.o -lpng -o mandel_seq
+gcc -c -O3  -fopenmp mandel_omp.c
+gcc -O3  -fopenmp mandel_omp.o pngwriter.o walltime.o -lpng -o mandel_omp
+==== Sequential Mandelbrot ====
+Total time:                 67.2394 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        4.00778e-06 seconds
+Avg. time per iteration:    2.07877e-09 seconds
+Iterations/second:          4.81053e+08
+MFlop/s:                    3848.42
+
+==== Parallel Mandelbrot: 4 thread(s) ====
+Total time:                 19.2002 seconds
+Image size:                 4096 x 4096 = 16777216 Pixels
+Total number of iterations: 32345672629
+Avg. time per pixel:        1.14442e-06 seconds
+Avg. time per iteration:    5.93595e-10 seconds
+Iterations/second:          1.68465e+09
+MFlop/s:                    13477.2
+
+==== Finished ====

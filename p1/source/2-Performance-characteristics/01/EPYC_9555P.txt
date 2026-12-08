@@ -1,0 +1,7 @@
+AMD EPYC 9555P 64-Core Processor:
+
+P_{core} = 2 x 2 x 8 x 3.2 GHz = 102.4 GFlops/s
+P_{CPU}  = 64 x P_{core}      = 6553.6 GFlops/s
+P_{node} = 1 x P_{CPU}       = 6553.6 GFlops/s
+P_{Bre}  = 16 x P_{node}      = 104857.6 GFlops/s
+                             = 104.8576 TFlops/s

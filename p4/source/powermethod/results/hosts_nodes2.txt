@@ -1,0 +1,2 @@
+      8 node7.cluster.lan
+      8 node8.cluster.lan

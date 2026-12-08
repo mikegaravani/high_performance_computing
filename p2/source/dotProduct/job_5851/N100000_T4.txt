@@ -1,0 +1,11 @@
+=== OPENMP DIAGNOSTICS ===
+Requested max threads: 4
+Actual threads: 4
+OpenMP places: 10
+==========================
+Serial execution time = 0.0135292 sec
+Serial result = 3.33328e+13
+Reduction result = 3.33328e+13
+Critical result = 3.33328e+13
+Parallel dot product = 3.33328e+13 time using reduction method = 0.00346086 sec, time using critical method 0.00346617 sec
+CSV,100000,4,0.0135292,0.00346086,0.00346617

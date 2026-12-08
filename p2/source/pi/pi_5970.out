@@ -1,0 +1,15 @@
+make: Nothing to be done for 'all'.
+Running on node: node5.cluster.lan
+Allocated nodes: node5
+Threads: 1
+pi=3.141593e+00, N=10000000000, time_srl=8.989271e+00 secs
+pi=3.141593e+00, N=10000000000, time_plr=8.993827e+00 secs
+Threads: 2
+pi=3.141593e+00, N=10000000000, time_srl=8.995202e+00 secs
+pi=3.141593e+00, N=10000000000, time_plr=4.501291e+00 secs
+Threads: 4
+pi=3.141593e+00, N=10000000000, time_srl=8.996524e+00 secs
+pi=3.141593e+00, N=10000000000, time_plr=2.252065e+00 secs
+Threads: 8
+pi=3.141593e+00, N=10000000000, time_srl=8.999369e+00 secs
+pi=3.141593e+00, N=10000000000, time_plr=1.128372e+00 secs

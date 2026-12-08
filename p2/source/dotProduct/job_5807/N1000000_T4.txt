@@ -1,0 +1,6 @@
+Serial execution time = 0.135238 sec
+Serial result = 3.33333e+16
+Reduction result = 3.33333e+16
+Critical result = 3.33333e+16
+Parallel dot product = 3.33333e+16 time using reduction method = 0.0693451 sec, time using critical method 0.0697984 sec
+CSV,1000000,4,0.135238,0.0693451,0.0697984

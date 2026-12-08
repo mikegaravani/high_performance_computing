@@ -1,0 +1,4 @@
+      4 node10.cluster.lan
+      4 node7.cluster.lan
+      4 node8.cluster.lan
+      4 node9.cluster.lan

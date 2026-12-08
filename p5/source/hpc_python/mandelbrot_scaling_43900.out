@@ -1,0 +1,390 @@
+Running 50 tasks with 2 workers
+MPI initialized with     3 processes
+Run took 1.249065 seconds
+Process     1 has done         25 tasks
+Process     2 has done         25 tasks
+Done.
+Running 50 tasks with 3 workers
+MPI initialized with     4 processes
+Run took 0.819910 seconds
+Process     1 has done         17 tasks
+Process     2 has done         17 tasks
+Process     3 has done         16 tasks
+Done.
+Running 50 tasks with 4 workers
+MPI initialized with     5 processes
+Run took 0.628050 seconds
+Process     1 has done         13 tasks
+Process     2 has done         13 tasks
+Process     3 has done         12 tasks
+Process     4 has done         12 tasks
+Done.
+Running 50 tasks with 5 workers
+MPI initialized with     6 processes
+Run took 0.496020 seconds
+Process     1 has done         10 tasks
+Process     2 has done         10 tasks
+Process     3 has done         10 tasks
+Process     4 has done         10 tasks
+Process     5 has done         10 tasks
+Done.
+Running 50 tasks with 6 workers
+MPI initialized with     7 processes
+Run took 0.426435 seconds
+Process     1 has done          8 tasks
+Process     2 has done          8 tasks
+Process     3 has done          8 tasks
+Process     4 has done          8 tasks
+Process     5 has done          9 tasks
+Process     6 has done          9 tasks
+Done.
+Running 50 tasks with 7 workers
+MPI initialized with     8 processes
+Run took 0.395088 seconds
+Process     1 has done          7 tasks
+Process     2 has done          7 tasks
+Process     3 has done          7 tasks
+Process     4 has done          7 tasks
+Process     5 has done          8 tasks
+Process     6 has done          7 tasks
+Process     7 has done          7 tasks
+Done.
+Running 50 tasks with 8 workers
+MPI initialized with     9 processes
+Run took 0.325278 seconds
+Process     1 has done          7 tasks
+Process     2 has done          6 tasks
+Process     3 has done          7 tasks
+Process     4 has done          6 tasks
+Process     5 has done          7 tasks
+Process     6 has done          6 tasks
+Process     7 has done          6 tasks
+Process     8 has done          5 tasks
+Done.
+Running 50 tasks with 9 workers
+MPI initialized with    10 processes
+Run took 0.324701 seconds
+Process     1 has done          6 tasks
+Process     2 has done          5 tasks
+Process     3 has done          6 tasks
+Process     4 has done          6 tasks
+Process     5 has done          6 tasks
+Process     6 has done          6 tasks
+Process     7 has done          5 tasks
+Process     8 has done          5 tasks
+Process     9 has done          5 tasks
+Done.
+Running 50 tasks with 10 workers
+MPI initialized with    11 processes
+Run took 0.329783 seconds
+Process     1 has done          5 tasks
+Process     2 has done          5 tasks
+Process     3 has done          5 tasks
+Process     4 has done          5 tasks
+Process     5 has done          5 tasks
+Process     6 has done          5 tasks
+Process     7 has done          5 tasks
+Process     8 has done          5 tasks
+Process     9 has done          5 tasks
+Process    10 has done          5 tasks
+Done.
+Running 50 tasks with 11 workers
+MPI initialized with    12 processes
+Run took 0.265100 seconds
+Process     1 has done          5 tasks
+Process     2 has done          4 tasks
+Process     3 has done          5 tasks
+Process     4 has done          5 tasks
+Process     5 has done          4 tasks
+Process     6 has done          4 tasks
+Process     7 has done          5 tasks
+Process     8 has done          5 tasks
+Process     9 has done          5 tasks
+Process    10 has done          4 tasks
+Process    11 has done          4 tasks
+Done.
+Running 50 tasks with 12 workers
+MPI initialized with    13 processes
+Run took 0.303067 seconds
+Process     1 has done          6 tasks
+Process     2 has done          4 tasks
+Process     3 has done          3 tasks
+Process     4 has done          4 tasks
+Process     5 has done          4 tasks
+Process     6 has done          4 tasks
+Process     7 has done          4 tasks
+Process     8 has done          5 tasks
+Process     9 has done          4 tasks
+Process    10 has done          4 tasks
+Process    11 has done          4 tasks
+Process    12 has done          4 tasks
+Done.
+Running 50 tasks with 13 workers
+MPI initialized with    14 processes
+Run took 0.280573 seconds
+Process     1 has done          5 tasks
+Process     2 has done          5 tasks
+Process     3 has done          4 tasks
+Process     4 has done          5 tasks
+Process     5 has done          3 tasks
+Process     6 has done          5 tasks
+Process     7 has done          3 tasks
+Process     8 has done          3 tasks
+Process     9 has done          3 tasks
+Process    10 has done          3 tasks
+Process    11 has done          3 tasks
+Process    12 has done          5 tasks
+Process    13 has done          3 tasks
+Done.
+Running 50 tasks with 14 workers
+MPI initialized with    15 processes
+Run took 0.217253 seconds
+Process     1 has done          3 tasks
+Process     2 has done          4 tasks
+Process     3 has done          3 tasks
+Process     4 has done          3 tasks
+Process     5 has done          4 tasks
+Process     6 has done          3 tasks
+Process     7 has done          3 tasks
+Process     8 has done          4 tasks
+Process     9 has done          5 tasks
+Process    10 has done          3 tasks
+Process    11 has done          4 tasks
+Process    12 has done          4 tasks
+Process    13 has done          3 tasks
+Process    14 has done          4 tasks
+Done.
+Running 50 tasks with 15 workers
+MPI initialized with    16 processes
+Run took 0.227876 seconds
+Process     1 has done          4 tasks
+Process     2 has done          4 tasks
+Process     3 has done          3 tasks
+Process     4 has done          4 tasks
+Process     5 has done          4 tasks
+Process     6 has done          3 tasks
+Process     7 has done          3 tasks
+Process     8 has done          3 tasks
+Process     9 has done          3 tasks
+Process    10 has done          3 tasks
+Process    11 has done          4 tasks
+Process    12 has done          3 tasks
+Process    13 has done          3 tasks
+Process    14 has done          3 tasks
+Process    15 has done          3 tasks
+Done.
+Running 50 tasks with 16 workers
+MPI initialized with    17 processes
+Run took 0.215169 seconds
+Process     1 has done          3 tasks
+Process     2 has done          3 tasks
+Process     3 has done          4 tasks
+Process     4 has done          3 tasks
+Process     5 has done          3 tasks
+Process     6 has done          3 tasks
+Process     7 has done          3 tasks
+Process     8 has done          4 tasks
+Process     9 has done          3 tasks
+Process    10 has done          4 tasks
+Process    11 has done          2 tasks
+Process    12 has done          3 tasks
+Process    13 has done          2 tasks
+Process    14 has done          3 tasks
+Process    15 has done          3 tasks
+Process    16 has done          4 tasks
+Done.
+Running 100 tasks with 2 workers
+MPI initialized with     3 processes
+Run took 1.249515 seconds
+Process     1 has done         50 tasks
+Process     2 has done         50 tasks
+Done.
+Running 100 tasks with 3 workers
+MPI initialized with     4 processes
+Run took 0.839016 seconds
+Process     1 has done         34 tasks
+Process     2 has done         32 tasks
+Process     3 has done         34 tasks
+Done.
+Running 100 tasks with 4 workers
+MPI initialized with     5 processes
+Run took 0.629140 seconds
+Process     1 has done         25 tasks
+Process     2 has done         25 tasks
+Process     3 has done         24 tasks
+Process     4 has done         26 tasks
+Done.
+Running 100 tasks with 5 workers
+MPI initialized with     6 processes
+Run took 0.510821 seconds
+Process     1 has done         20 tasks
+Process     2 has done         19 tasks
+Process     3 has done         21 tasks
+Process     4 has done         21 tasks
+Process     5 has done         19 tasks
+Done.
+Running 100 tasks with 6 workers
+MPI initialized with     7 processes
+Run took 0.417745 seconds
+Process     1 has done         17 tasks
+Process     2 has done         17 tasks
+Process     3 has done         17 tasks
+Process     4 has done         16 tasks
+Process     5 has done         17 tasks
+Process     6 has done         16 tasks
+Done.
+Running 100 tasks with 7 workers
+MPI initialized with     8 processes
+Run took 0.362536 seconds
+Process     1 has done         14 tasks
+Process     2 has done         14 tasks
+Process     3 has done         14 tasks
+Process     4 has done         15 tasks
+Process     5 has done         14 tasks
+Process     6 has done         15 tasks
+Process     7 has done         14 tasks
+Done.
+Running 100 tasks with 8 workers
+MPI initialized with     9 processes
+Run took 0.330996 seconds
+Process     1 has done         13 tasks
+Process     2 has done         12 tasks
+Process     3 has done         13 tasks
+Process     4 has done         11 tasks
+Process     5 has done         12 tasks
+Process     6 has done         13 tasks
+Process     7 has done         13 tasks
+Process     8 has done         13 tasks
+Done.
+Running 100 tasks with 9 workers
+MPI initialized with    10 processes
+Run took 0.296157 seconds
+Process     1 has done         11 tasks
+Process     2 has done         11 tasks
+Process     3 has done         11 tasks
+Process     4 has done         11 tasks
+Process     5 has done         12 tasks
+Process     6 has done         12 tasks
+Process     7 has done         11 tasks
+Process     8 has done         11 tasks
+Process     9 has done         10 tasks
+Done.
+Running 100 tasks with 10 workers
+MPI initialized with    11 processes
+Run took 0.264260 seconds
+Process     1 has done         10 tasks
+Process     2 has done         11 tasks
+Process     3 has done         10 tasks
+Process     4 has done         10 tasks
+Process     5 has done         10 tasks
+Process     6 has done         10 tasks
+Process     7 has done          9 tasks
+Process     8 has done          9 tasks
+Process     9 has done         10 tasks
+Process    10 has done         11 tasks
+Done.
+Running 100 tasks with 11 workers
+MPI initialized with    12 processes
+Run took 0.251812 seconds
+Process     1 has done          8 tasks
+Process     2 has done          9 tasks
+Process     3 has done         10 tasks
+Process     4 has done          9 tasks
+Process     5 has done          8 tasks
+Process     6 has done         10 tasks
+Process     7 has done         10 tasks
+Process     8 has done          9 tasks
+Process     9 has done          9 tasks
+Process    10 has done         10 tasks
+Process    11 has done          8 tasks
+Done.
+Running 100 tasks with 12 workers
+MPI initialized with    13 processes
+Run took 0.243136 seconds
+Process     1 has done          9 tasks
+Process     2 has done         10 tasks
+Process     3 has done          8 tasks
+Process     4 has done          8 tasks
+Process     5 has done          9 tasks
+Process     6 has done          8 tasks
+Process     7 has done          8 tasks
+Process     8 has done          7 tasks
+Process     9 has done          9 tasks
+Process    10 has done          8 tasks
+Process    11 has done          9 tasks
+Process    12 has done          7 tasks
+Done.
+Running 100 tasks with 13 workers
+MPI initialized with    14 processes
+Run took 0.204469 seconds
+Process     1 has done          8 tasks
+Process     2 has done          8 tasks
+Process     3 has done          8 tasks
+Process     4 has done          7 tasks
+Process     5 has done          7 tasks
+Process     6 has done          8 tasks
+Process     7 has done          8 tasks
+Process     8 has done          8 tasks
+Process     9 has done          7 tasks
+Process    10 has done          8 tasks
+Process    11 has done          7 tasks
+Process    12 has done          8 tasks
+Process    13 has done          8 tasks
+Done.
+Running 100 tasks with 14 workers
+MPI initialized with    15 processes
+Run took 0.214664 seconds
+Process     1 has done          7 tasks
+Process     2 has done          7 tasks
+Process     3 has done          7 tasks
+Process     4 has done          8 tasks
+Process     5 has done          7 tasks
+Process     6 has done          7 tasks
+Process     7 has done          7 tasks
+Process     8 has done          6 tasks
+Process     9 has done          8 tasks
+Process    10 has done          7 tasks
+Process    11 has done          8 tasks
+Process    12 has done          7 tasks
+Process    13 has done          7 tasks
+Process    14 has done          7 tasks
+Done.
+Running 100 tasks with 15 workers
+MPI initialized with    16 processes
+Run took 0.245440 seconds
+Process     1 has done          7 tasks
+Process     2 has done          7 tasks
+Process     3 has done          9 tasks
+Process     4 has done          5 tasks
+Process     5 has done          4 tasks
+Process     6 has done          9 tasks
+Process     7 has done          4 tasks
+Process     8 has done          4 tasks
+Process     9 has done          7 tasks
+Process    10 has done          9 tasks
+Process    11 has done          7 tasks
+Process    12 has done          4 tasks
+Process    13 has done          9 tasks
+Process    14 has done          8 tasks
+Process    15 has done          7 tasks
+Done.
+Running 100 tasks with 16 workers
+MPI initialized with    17 processes
+Run took 0.189975 seconds
+Process     1 has done          6 tasks
+Process     2 has done          5 tasks
+Process     3 has done          7 tasks
+Process     4 has done          7 tasks
+Process     5 has done          5 tasks
+Process     6 has done          6 tasks
+Process     7 has done          6 tasks
+Process     8 has done          7 tasks
+Process     9 has done          6 tasks
+Process    10 has done          5 tasks
+Process    11 has done          7 tasks
+Process    12 has done          7 tasks
+Process    13 has done          6 tasks
+Process    14 has done          7 tasks
+Process    15 has done          7 tasks
+Process    16 has done          6 tasks
+Done.

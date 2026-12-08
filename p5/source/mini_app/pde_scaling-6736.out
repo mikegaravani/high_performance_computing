@@ -1,0 +1,1806 @@
+g++ -O3 -fopenmp -c operators.cpp
+g++ -O3 -fopenmp -c linalg.cpp
+g++ -O3 -fopenmp -c main.cpp
+g++ -O3 -fopenmp walltime.o   stats.o   data.o   operators.o   linalg.o   main.o -o main
+node6.cluster.lan
+STRONG n=64 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0200302 seconds
+1007 conjugate gradient iterations, at rate of 50274.2 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0200302 ###
+Goodbye!
+STRONG n=64 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0197414 seconds
+1007 conjugate gradient iterations, at rate of 51009.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0197414 ###
+Goodbye!
+STRONG n=64 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0197484 seconds
+1007 conjugate gradient iterations, at rate of 50991.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0197484 ###
+Goodbye!
+STRONG n=64 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0144586 seconds
+1007 conjugate gradient iterations, at rate of 69647.1 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.0144586 ###
+Goodbye!
+STRONG n=64 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0140167 seconds
+1007 conjugate gradient iterations, at rate of 71842.7 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.0140167 ###
+Goodbye!
+STRONG n=64 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0140651 seconds
+1007 conjugate gradient iterations, at rate of 71595.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 2, 64, 100, 1007, 301, 0.0140651 ###
+Goodbye!
+STRONG n=64 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0116186 seconds
+1007 conjugate gradient iterations, at rate of 86671.4 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.0116186 ###
+Goodbye!
+STRONG n=64 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0113594 seconds
+1007 conjugate gradient iterations, at rate of 88649.1 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.0113594 ###
+Goodbye!
+STRONG n=64 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0117114 seconds
+1007 conjugate gradient iterations, at rate of 85984.7 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 4, 64, 100, 1007, 301, 0.0117114 ###
+Goodbye!
+STRONG n=64 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0126498 seconds
+1007 conjugate gradient iterations, at rate of 79605.7 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.0126498 ###
+Goodbye!
+STRONG n=64 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0128791 seconds
+1007 conjugate gradient iterations, at rate of 78188.9 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.0128791 ###
+Goodbye!
+STRONG n=64 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0126135 seconds
+1007 conjugate gradient iterations, at rate of 79834.9 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 64, 100, 1007, 301, 0.0126135 ###
+Goodbye!
+STRONG n=64 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0417454 seconds
+1007 conjugate gradient iterations, at rate of 24122.4 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.0417454 ###
+Goodbye!
+STRONG n=64 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0411196 seconds
+1007 conjugate gradient iterations, at rate of 24489.5 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.0411196 ###
+Goodbye!
+STRONG n=64 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0418366 seconds
+1007 conjugate gradient iterations, at rate of 24069.9 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 64, 100, 1007, 301, 0.0418366 ###
+Goodbye!
+STRONG n=128 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.102518 seconds
+1513 conjugate gradient iterations, at rate of 14758.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.102518 ###
+Goodbye!
+STRONG n=128 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.1031 seconds
+1513 conjugate gradient iterations, at rate of 14675.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.1031 ###
+Goodbye!
+STRONG n=128 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.102 seconds
+1513 conjugate gradient iterations, at rate of 14833.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.102 ###
+Goodbye!
+STRONG n=128 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.057818 seconds
+1512 conjugate gradient iterations, at rate of 26151 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.057818 ###
+Goodbye!
+STRONG n=128 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0579152 seconds
+1512 conjugate gradient iterations, at rate of 26107.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.0579152 ###
+Goodbye!
+STRONG n=128 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0574083 seconds
+1512 conjugate gradient iterations, at rate of 26337.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 128, 100, 1512, 300, 0.0574083 ###
+Goodbye!
+STRONG n=128 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0355769 seconds
+1513 conjugate gradient iterations, at rate of 42527.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1513, 300, 0.0355769 ###
+Goodbye!
+STRONG n=128 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0352257 seconds
+1514 conjugate gradient iterations, at rate of 42980 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1514, 300, 0.0352257 ###
+Goodbye!
+STRONG n=128 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0353958 seconds
+1515 conjugate gradient iterations, at rate of 42801.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1515, 300, 0.0353958 ###
+Goodbye!
+STRONG n=128 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0274514 seconds
+1509 conjugate gradient iterations, at rate of 54969.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1509, 300, 0.0274514 ###
+Goodbye!
+STRONG n=128 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0276899 seconds
+1512 conjugate gradient iterations, at rate of 54604.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1512, 300, 0.0276899 ###
+Goodbye!
+STRONG n=128 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0277499 seconds
+1514 conjugate gradient iterations, at rate of 54558.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 128, 100, 1514, 300, 0.0277499 ###
+Goodbye!
+STRONG n=128 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0666267 seconds
+1513 conjugate gradient iterations, at rate of 22708.6 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1513, 300, 0.0666267 ###
+Goodbye!
+STRONG n=128 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0661045 seconds
+1512 conjugate gradient iterations, at rate of 22872.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1512, 300, 0.0661045 ###
+Goodbye!
+STRONG n=128 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0659959 seconds
+1513 conjugate gradient iterations, at rate of 22925.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 128, 100, 1513, 300, 0.0659959 ###
+Goodbye!
+STRONG n=256 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.709021 seconds
+2782 conjugate gradient iterations, at rate of 3923.72 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.709021 ###
+Goodbye!
+STRONG n=256 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.685811 seconds
+2782 conjugate gradient iterations, at rate of 4056.51 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.685811 ###
+Goodbye!
+STRONG n=256 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.684456 seconds
+2782 conjugate gradient iterations, at rate of 4064.54 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.684456 ###
+Goodbye!
+STRONG n=256 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.363738 seconds
+2783 conjugate gradient iterations, at rate of 7651.12 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.363738 ###
+Goodbye!
+STRONG n=256 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.35994 seconds
+2783 conjugate gradient iterations, at rate of 7731.85 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.35994 ###
+Goodbye!
+STRONG n=256 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.36254 seconds
+2783 conjugate gradient iterations, at rate of 7676.39 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 256, 100, 2783, 300, 0.36254 ###
+Goodbye!
+STRONG n=256 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.190821 seconds
+2782 conjugate gradient iterations, at rate of 14579.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2782, 300, 0.190821 ###
+Goodbye!
+STRONG n=256 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.190717 seconds
+2782 conjugate gradient iterations, at rate of 14587 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2782, 300, 0.190717 ###
+Goodbye!
+STRONG n=256 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.191588 seconds
+2783 conjugate gradient iterations, at rate of 14526 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2783, 300, 0.191588 ###
+Goodbye!
+STRONG n=256 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.115857 seconds
+2784 conjugate gradient iterations, at rate of 24029.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2784, 300, 0.115857 ###
+Goodbye!
+STRONG n=256 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.114827 seconds
+2785 conjugate gradient iterations, at rate of 24253.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2785, 300, 0.114827 ###
+Goodbye!
+STRONG n=256 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.114623 seconds
+2784 conjugate gradient iterations, at rate of 24288.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 256, 100, 2784, 300, 0.114623 ###
+Goodbye!
+STRONG n=256 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.148617 seconds
+2783 conjugate gradient iterations, at rate of 18725.9 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2783, 300, 0.148617 ###
+Goodbye!
+STRONG n=256 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.151812 seconds
+2783 conjugate gradient iterations, at rate of 18331.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2783, 300, 0.151812 ###
+Goodbye!
+STRONG n=256 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.150528 seconds
+2786 conjugate gradient iterations, at rate of 18508.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2786, 300, 0.150528 ###
+Goodbye!
+STRONG n=512 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 4.94953 seconds
+5367 conjugate gradient iterations, at rate of 1084.34 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 4.94953 ###
+Goodbye!
+STRONG n=512 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 5.09804 seconds
+5367 conjugate gradient iterations, at rate of 1052.76 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 5.09804 ###
+Goodbye!
+STRONG n=512 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 4.94364 seconds
+5367 conjugate gradient iterations, at rate of 1085.64 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 512, 100, 5367, 300, 4.94364 ###
+Goodbye!
+STRONG n=512 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.61787 seconds
+5362 conjugate gradient iterations, at rate of 2048.23 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 2.61787 ###
+Goodbye!
+STRONG n=512 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.65089 seconds
+5362 conjugate gradient iterations, at rate of 2022.71 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 2.65089 ###
+Goodbye!
+STRONG n=512 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.64753 seconds
+5362 conjugate gradient iterations, at rate of 2025.29 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 512, 100, 5362, 300, 2.64753 ###
+Goodbye!
+STRONG n=512 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.3553 seconds
+5359 conjugate gradient iterations, at rate of 3954.09 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5359, 300, 1.3553 ###
+Goodbye!
+STRONG n=512 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.34019 seconds
+5370 conjugate gradient iterations, at rate of 4006.88 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5370, 300, 1.34019 ###
+Goodbye!
+STRONG n=512 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.35332 seconds
+5369 conjugate gradient iterations, at rate of 3967.28 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5369, 300, 1.35332 ###
+Goodbye!
+STRONG n=512 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.726633 seconds
+5351 conjugate gradient iterations, at rate of 7364.11 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5351, 300, 0.726633 ###
+Goodbye!
+STRONG n=512 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.730246 seconds
+5361 conjugate gradient iterations, at rate of 7341.36 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5361, 300, 0.730246 ###
+Goodbye!
+STRONG n=512 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.72905 seconds
+5360 conjugate gradient iterations, at rate of 7352.03 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 512, 100, 5360, 300, 0.72905 ###
+Goodbye!
+STRONG n=512 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.57905 seconds
+5364 conjugate gradient iterations, at rate of 9263.44 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5364, 300, 0.57905 ###
+Goodbye!
+STRONG n=512 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.575255 seconds
+5355 conjugate gradient iterations, at rate of 9308.92 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5355, 300, 0.575255 ###
+Goodbye!
+STRONG n=512 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.574475 seconds
+5364 conjugate gradient iterations, at rate of 9337.23 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5364, 300, 0.574475 ###
+Goodbye!
+STRONG n=1024 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 44.1802 seconds
+10543 conjugate gradient iterations, at rate of 238.637 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 44.1802 ###
+Goodbye!
+STRONG n=1024 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 44.6374 seconds
+10543 conjugate gradient iterations, at rate of 236.192 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 44.6374 ###
+Goodbye!
+STRONG n=1024 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 44.611 seconds
+10543 conjugate gradient iterations, at rate of 236.332 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 1, 1024, 100, 10543, 305, 44.611 ###
+Goodbye!
+STRONG n=1024 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 24.9227 seconds
+10476 conjugate gradient iterations, at rate of 420.339 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 24.9227 ###
+Goodbye!
+STRONG n=1024 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 24.9624 seconds
+10476 conjugate gradient iterations, at rate of 419.672 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 24.9624 ###
+Goodbye!
+STRONG n=1024 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 24.7327 seconds
+10476 conjugate gradient iterations, at rate of 423.569 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 2, 1024, 100, 10476, 302, 24.7327 ###
+Goodbye!
+STRONG n=1024 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 16.0059 seconds
+10480 conjugate gradient iterations, at rate of 654.757 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10480, 303, 16.0059 ###
+Goodbye!
+STRONG n=1024 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 16.0832 seconds
+10497 conjugate gradient iterations, at rate of 652.668 iters/second
+303 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10497, 303, 16.0832 ###
+Goodbye!
+STRONG n=1024 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 15.8373 seconds
+10434 conjugate gradient iterations, at rate of 658.825 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 1024, 100, 10434, 300, 15.8373 ###
+Goodbye!
+STRONG n=1024 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 10.4933 seconds
+10454 conjugate gradient iterations, at rate of 996.253 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10454, 301, 10.4933 ###
+Goodbye!
+STRONG n=1024 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 11.0422 seconds
+10462 conjugate gradient iterations, at rate of 947.457 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10462, 301, 11.0422 ###
+Goodbye!
+STRONG n=1024 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 11.0019 seconds
+10553 conjugate gradient iterations, at rate of 959.194 iters/second
+306 newton iterations
+--------------------------------------------------------------------------------
+### 8, 1024, 100, 10553, 306, 11.0019 ###
+Goodbye!
+STRONG n=1024 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.46779 seconds
+10536 conjugate gradient iterations, at rate of 3038.25 iters/second
+306 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10536, 306, 3.46779 ###
+Goodbye!
+STRONG n=1024 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.50713 seconds
+10525 conjugate gradient iterations, at rate of 3001.03 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10525, 305, 3.50713 ###
+Goodbye!
+STRONG n=1024 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.49686 seconds
+10526 conjugate gradient iterations, at rate of 3010.13 iters/second
+305 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10526, 305, 3.49686 ###
+Goodbye!
+WEAK base=64 n=64 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.019939 seconds
+1007 conjugate gradient iterations, at rate of 50504.1 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.019939 ###
+Goodbye!
+WEAK base=64 n=64 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0200272 seconds
+1007 conjugate gradient iterations, at rate of 50281.6 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0200272 ###
+Goodbye!
+WEAK base=64 n=64 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 64 * 64 dx = 0.015873
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0198768 seconds
+1007 conjugate gradient iterations, at rate of 50662.2 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 1, 64, 100, 1007, 301, 0.0198768 ###
+Goodbye!
+WEAK base=64 n=91 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.027131 seconds
+1196 conjugate gradient iterations, at rate of 44082.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1196, 300, 0.027131 ###
+Goodbye!
+WEAK base=64 n=91 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0270429 seconds
+1196 conjugate gradient iterations, at rate of 44226 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1196, 300, 0.0270429 ###
+Goodbye!
+WEAK base=64 n=91 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 91 * 91 dx = 0.0111111
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0272123 seconds
+1196 conjugate gradient iterations, at rate of 43950.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 91, 100, 1196, 300, 0.0272123 ###
+Goodbye!
+WEAK base=64 n=128 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0356909 seconds
+1511 conjugate gradient iterations, at rate of 42335.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1511, 300, 0.0356909 ###
+Goodbye!
+WEAK base=64 n=128 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0359533 seconds
+1512 conjugate gradient iterations, at rate of 42054.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1512, 300, 0.0359533 ###
+Goodbye!
+WEAK base=64 n=128 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0353199 seconds
+1512 conjugate gradient iterations, at rate of 42808.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 128, 100, 1512, 300, 0.0353199 ###
+Goodbye!
+WEAK base=64 n=181 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0524004 seconds
+2032 conjugate gradient iterations, at rate of 38778.3 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2032, 300, 0.0524004 ###
+Goodbye!
+WEAK base=64 n=181 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0525354 seconds
+2033 conjugate gradient iterations, at rate of 38697.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2033, 300, 0.0525354 ###
+Goodbye!
+WEAK base=64 n=181 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.0525986 seconds
+2036 conjugate gradient iterations, at rate of 38708.3 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 181, 100, 2036, 300, 0.0525986 ###
+Goodbye!
+WEAK base=64 n=256 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.144572 seconds
+2782 conjugate gradient iterations, at rate of 19243.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2782, 300, 0.144572 ###
+Goodbye!
+WEAK base=64 n=256 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.150619 seconds
+2782 conjugate gradient iterations, at rate of 18470.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2782, 300, 0.150619 ###
+Goodbye!
+WEAK base=64 n=256 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.150793 seconds
+2782 conjugate gradient iterations, at rate of 18449.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 256, 100, 2782, 300, 0.150793 ###
+Goodbye!
+WEAK base=128 n=128 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.102464 seconds
+1513 conjugate gradient iterations, at rate of 14766.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.102464 ###
+Goodbye!
+WEAK base=128 n=128 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.102367 seconds
+1513 conjugate gradient iterations, at rate of 14780.1 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.102367 ###
+Goodbye!
+WEAK base=128 n=128 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 128 * 128 dx = 0.00787402
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.102839 seconds
+1513 conjugate gradient iterations, at rate of 14712.3 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 128, 100, 1513, 300, 0.102839 ###
+Goodbye!
+WEAK base=128 n=181 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.142233 seconds
+2032 conjugate gradient iterations, at rate of 14286.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2032, 300, 0.142233 ###
+Goodbye!
+WEAK base=128 n=181 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.142897 seconds
+2032 conjugate gradient iterations, at rate of 14220 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2032, 300, 0.142897 ###
+Goodbye!
+WEAK base=128 n=181 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 181 * 181 dx = 0.00555556
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.141876 seconds
+2032 conjugate gradient iterations, at rate of 14322.4 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 181, 100, 2032, 300, 0.141876 ###
+Goodbye!
+WEAK base=128 n=256 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.192082 seconds
+2786 conjugate gradient iterations, at rate of 14504.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2786, 300, 0.192082 ###
+Goodbye!
+WEAK base=128 n=256 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.192027 seconds
+2785 conjugate gradient iterations, at rate of 14503.2 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2785, 300, 0.192027 ###
+Goodbye!
+WEAK base=128 n=256 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.193842 seconds
+2786 conjugate gradient iterations, at rate of 14372.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 256, 100, 2786, 300, 0.193842 ###
+Goodbye!
+WEAK base=128 n=362 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.27286 seconds
+3853 conjugate gradient iterations, at rate of 14120.8 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3853, 300, 0.27286 ###
+Goodbye!
+WEAK base=128 n=362 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.272872 seconds
+3849 conjugate gradient iterations, at rate of 14105.5 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3849, 300, 0.272872 ###
+Goodbye!
+WEAK base=128 n=362 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.274774 seconds
+3855 conjugate gradient iterations, at rate of 14029.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 362, 100, 3855, 300, 0.274774 ###
+Goodbye!
+WEAK base=128 n=512 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.575792 seconds
+5356 conjugate gradient iterations, at rate of 9301.96 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5356, 300, 0.575792 ###
+Goodbye!
+WEAK base=128 n=512 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.576695 seconds
+5350 conjugate gradient iterations, at rate of 9277 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5350, 300, 0.576695 ###
+Goodbye!
+WEAK base=128 n=512 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.574715 seconds
+5368 conjugate gradient iterations, at rate of 9340.28 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 16, 512, 100, 5368, 301, 0.574715 ###
+Goodbye!
+WEAK base=256 n=256 threads=1 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.703932 seconds
+2782 conjugate gradient iterations, at rate of 3952.09 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.703932 ###
+Goodbye!
+WEAK base=256 n=256 threads=1 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.707582 seconds
+2782 conjugate gradient iterations, at rate of 3931.7 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.707582 ###
+Goodbye!
+WEAK base=256 n=256 threads=1 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 256 * 256 dx = 0.00392157
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.685013 seconds
+2782 conjugate gradient iterations, at rate of 4061.24 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 1, 256, 100, 2782, 300, 0.685013 ###
+Goodbye!
+WEAK base=256 n=362 threads=2 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.959661 seconds
+3857 conjugate gradient iterations, at rate of 4019.13 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.959661 ###
+Goodbye!
+WEAK base=256 n=362 threads=2 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.96939 seconds
+3857 conjugate gradient iterations, at rate of 3978.79 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.96939 ###
+Goodbye!
+WEAK base=256 n=362 threads=2 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 362 * 362 dx = 0.00277008
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 0.957169 seconds
+3857 conjugate gradient iterations, at rate of 4029.59 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 2, 362, 100, 3857, 300, 0.957169 ###
+Goodbye!
+WEAK base=256 n=512 threads=4 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.3371 seconds
+5354 conjugate gradient iterations, at rate of 4004.19 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5354, 300, 1.3371 ###
+Goodbye!
+WEAK base=256 n=512 threads=4 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.34789 seconds
+5367 conjugate gradient iterations, at rate of 3981.78 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5367, 300, 1.34789 ###
+Goodbye!
+WEAK base=256 n=512 threads=4 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 512 * 512 dx = 0.00195695
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 1.35052 seconds
+5365 conjugate gradient iterations, at rate of 3972.54 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 4, 512, 100, 5365, 300, 1.35052 ###
+Goodbye!
+WEAK base=256 n=724 threads=8 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.15665 seconds
+7486 conjugate gradient iterations, at rate of 3471.12 iters/second
+301 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7486, 301, 2.15665 ###
+Goodbye!
+WEAK base=256 n=724 threads=8 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.11969 seconds
+7476 conjugate gradient iterations, at rate of 3526.94 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7476, 300, 2.11969 ###
+Goodbye!
+WEAK base=256 n=724 threads=8 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 724 * 724 dx = 0.00138313
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 2.14303 seconds
+7470 conjugate gradient iterations, at rate of 3485.72 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 8, 724, 100, 7470, 300, 2.14303 ###
+Goodbye!
+WEAK base=256 n=1024 threads=16 repeat=1
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.56906 seconds
+10521 conjugate gradient iterations, at rate of 2947.84 iters/second
+304 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10521, 304, 3.56906 ###
+Goodbye!
+WEAK base=256 n=1024 threads=16 repeat=2
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.48251 seconds
+10449 conjugate gradient iterations, at rate of 3000.42 iters/second
+300 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10449, 300, 3.48251 ###
+Goodbye!
+WEAK base=256 n=1024 threads=16 repeat=3
+================================================================================
+                      Welcome to mini-stencil!
+version   :: C++ OpenMP
+mesh      :: 1024 * 1024 dx = 0.000977517
+time      :: 100 time steps from 0 .. 0.005
+iteration :: CG 300, Newton 50, tolerance 1e-06
+================================================================================
+--------------------------------------------------------------------------------
+simulation took 3.53656 seconds
+10474 conjugate gradient iterations, at rate of 2961.64 iters/second
+302 newton iterations
+--------------------------------------------------------------------------------
+### 16, 1024, 100, 10474, 302, 3.53656 ###
+Goodbye!
+All benchmark runs finished.

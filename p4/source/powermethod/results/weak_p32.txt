@@ -1,0 +1,335 @@
+[Proc  22] Doing rows 38896 to 40663
+[Proc  31] Doing rows 54802 to 56568
+[Proc   2] Doing rows 3536 to 5303
+[Proc  14] Doing rows 24752 to 26519
+[Proc  21] Doing rows 37128 to 38895
+Doing 300 power iterations on 56569x56569 matrix distributed row-wise over 32 processes...
+[Proc   0] Doing rows 0 to 1767
+[Proc   1] Doing rows 1768 to 3535
+[Proc   4] Doing rows 7072 to 8839
+[Proc   8] Doing rows 14144 to 15911
+[Proc  11] Doing rows 19448 to 21215
+[Proc  13] Doing rows 22984 to 24751
+[Proc  16] Doing rows 28288 to 30055
+[Proc  17] Doing rows 30056 to 31823
+[Proc  20] Doing rows 35360 to 37127
+[Proc  25] Doing rows 44200 to 45966
+[Proc   6] Doing rows 10608 to 12375
+[Proc  18] Doing rows 31824 to 33591
+[Proc  24] Doing rows 42432 to 44199
+[Proc  27] Doing rows 47734 to 49500
+[Proc   7] Doing rows 12376 to 14143
+[Proc  15] Doing rows 26520 to 28287
+[Proc  26] Doing rows 45967 to 47733
+[Proc  10] Doing rows 17680 to 19447
+[Proc   9] Doing rows 15912 to 17679
+[Proc  23] Doing rows 40664 to 42431
+[Proc  29] Doing rows 51268 to 53034
+[Proc  12] Doing rows 21216 to 22983
+[Proc   3] Doing rows 5304 to 7071
+[Proc  19] Doing rows 33592 to 35359
+[Proc  28] Doing rows 49501 to 51267
+[Proc   5] Doing rows 8840 to 10607
+[Proc  30] Doing rows 53035 to 54801
+iteration / theta/ error:    0 /     28282.54181 /     1.637677367482948e+04
+iteration / theta/ error:    1 /     42487.20379 /     1.094300703762850e+04
+iteration / theta/ error:    2 /     47180.19591 /     7.945863359776108e+03
+iteration / theta/ error:    3 /     49522.43368 /     6.221214106094279e+03
+iteration / theta/ error:    4 /     50929.77883 /     5.108937642505606e+03
+iteration / theta/ error:    5 /     51869.69918 /     4.332683003760724e+03
+iteration / theta/ error:    6 /     52541.97597 /     3.760064829230805e+03
+iteration / theta/ error:    7 /     53046.55616 /     3.320204372582245e+03
+iteration / theta/ error:    8 /     53439.08985 /     2.971758678961095e+03
+iteration / theta/ error:    9 /     53753.05809 /     2.688962258789217e+03
+iteration / theta/ error:   10 /     54009.82165 /     2.454907017736368e+03
+iteration / theta/ error:   11 /     54223.65175 /     2.258032047351942e+03
+iteration / theta/ error:   12 /     54404.44546 /     2.090163062625610e+03
+iteration / theta/ error:   13 /     54559.28130 /     1.945356320325274e+03
+iteration / theta/ error:   14 /     54693.35513 /     1.819186104808997e+03
+iteration / theta/ error:   15 /     54810.56631 /     1.708289124819521e+03
+iteration / theta/ error:   16 /     54913.89782 /     1.610063876825282e+03
+iteration / theta/ error:   17 /     55005.67010 /     1.522466748449816e+03
+iteration / theta/ error:   18 /     55087.71507 /     1.443870343990579e+03
+iteration / theta/ error:   19 /     55161.49803 /     1.372962906277148e+03
+iteration / theta/ error:   20 /     55228.20490 /     1.308675536707093e+03
+iteration / theta/ error:   21 /     55288.80569 /     1.250128627396598e+03
+iteration / theta/ error:   22 /     55344.10143 /     1.196591831696373e+03
+iteration / theta/ error:   23 /     55394.75940 /     1.147453743166454e+03
+iteration / theta/ error:   24 /     55441.33989 /     1.102198646847090e+03
+iteration / theta/ error:   25 /     55484.31682 /     1.060388495770102e+03
+iteration / theta/ error:   26 /     55524.09371 /     1.021648797474204e+03
+iteration / theta/ error:   27 /     55561.01629 /     9.856574601806426e+02
+iteration / theta/ error:   28 /     55595.38245 /     9.521359027994455e+02
+iteration / theta/ error:   29 /     55627.45025 /     9.208419131500425e+02
+iteration / theta/ error:   30 /     55657.44433 /     8.915638681416322e+02
+iteration / theta/ error:   31 /     55685.56112 /     8.641160236791549e+02
+iteration / theta/ error:   32 /     55711.97314 /     8.383346511720210e+02
+iteration / theta/ error:   33 /     55736.83251 /     8.140748488497767e+02
+iteration / theta/ error:   34 /     55760.27385 /     7.912078945701683e+02
+iteration / theta/ error:   35 /     55782.41674 /     7.696190359070139e+02
+iteration / theta/ error:   36 /     55803.36773 /     7.492056354923676e+02
+iteration / theta/ error:   37 /     55823.22206 /     7.298756066306422e+02
+iteration / theta/ error:   38 /     55842.06513 /     7.115460873865037e+02
+iteration / theta/ error:   39 /     55859.97369 /     6.941423116159402e+02
+iteration / theta/ error:   40 /     55877.01695 /     6.775966434561797e+02
+iteration / theta/ error:   41 /     55893.25745 /     6.618477481338524e+02
+iteration / theta/ error:   42 /     55908.75183 /     6.468398769805523e+02
+iteration / theta/ error:   43 /     55923.55152 /     6.325222485547807e+02
+iteration / theta/ error:   44 /     55937.70333 /     6.188485109824460e+02
+iteration / theta/ error:   45 /     55951.24992 /     6.057762732158097e+02
+iteration / theta/ error:   46 /     55964.23027 /     5.932666950046588e+02
+iteration / theta/ error:   47 /     55976.68009 /     5.812841270754199e+02
+iteration / theta/ error:   48 /     55988.63208 /     5.697957944035295e+02
+iteration / theta/ error:   49 /     56000.11632 /     5.587715166034617e+02
+iteration / theta/ error:   50 /     56011.16047 /     5.481834603986201e+02
+iteration / theta/ error:   51 /     56021.79005 /     5.380059199082242e+02
+iteration / theta/ error:   52 /     56032.02858 /     5.282151211311580e+02
+iteration / theta/ error:   53 /     56041.89784 /     5.187890475419770e+02
+iteration / theta/ error:   54 /     56051.41800 /     5.097072841615055e+02
+iteration / theta/ error:   55 /     56060.60774 /     5.009508778394194e+02
+iteration / theta/ error:   56 /     56069.48442 /     4.925022118017461e+02
+iteration / theta/ error:   57 /     56078.06418 /     4.843448927824995e+02
+iteration / theta/ error:   58 /     56086.36206 /     4.764636492842780e+02
+iteration / theta/ error:   59 /     56094.39205 /     4.688442397042290e+02
+iteration / theta/ error:   60 /     56102.16724 /     4.614733692251488e+02
+iteration / theta/ error:   61 /     56109.69984 /     4.543386145110950e+02
+iteration / theta/ error:   62 /     56117.00127 /     4.474283553665585e+02
+iteration / theta/ error:   63 /     56124.08226 /     4.407317126212396e+02
+iteration / theta/ error:   64 /     56130.95282 /     4.342384915911982e+02
+iteration / theta/ error:   65 /     56137.62239 /     4.279391305439297e+02
+iteration / theta/ error:   66 /     56144.09981 /     4.218246536614519e+02
+iteration / theta/ error:   67 /     56150.39340 /     4.158866280534016e+02
+iteration / theta/ error:   68 /     56156.51100 /     4.101171244225055e+02
+iteration / theta/ error:   69 /     56162.46000 /     4.045086810288915e+02
+iteration / theta/ error:   70 /     56168.24736 /     3.990542706382841e+02
+iteration / theta/ error:   71 /     56173.87964 /     3.937472701729835e+02
+iteration / theta/ error:   72 /     56179.36307 /     3.885814328143212e+02
+iteration / theta/ error:   73 /     56184.70352 /     3.835508623315752e+02
+iteration / theta/ error:   74 /     56189.90653 /     3.786499894354839e+02
+iteration / theta/ error:   75 /     56194.97739 /     3.738735499750700e+02
+iteration / theta/ error:   76 /     56199.92107 /     3.692165648146736e+02
+iteration / theta/ error:   77 /     56204.74232 /     3.646743212442547e+02
+iteration / theta/ error:   78 /     56209.44562 /     3.602423557904520e+02
+iteration / theta/ error:   79 /     56214.03526 /     3.559164383086705e+02
+iteration / theta/ error:   80 /     56218.51528 /     3.516925572479495e+02
+iteration / theta/ error:   81 /     56222.88956 /     3.475669059905694e+02
+iteration / theta/ error:   82 /     56227.16177 /     3.435358701775735e+02
+iteration / theta/ error:   83 /     56231.33541 /     3.395960159395113e+02
+iteration / theta/ error:   84 /     56235.41383 /     3.357440789591799e+02
+iteration / theta/ error:   85 /     56239.40022 /     3.319769542997083e+02
+iteration / theta/ error:   86 /     56243.29761 /     3.282916869373072e+02
+iteration / theta/ error:   87 /     56247.10891 /     3.246854629434127e+02
+iteration / theta/ error:   88 /     56250.83691 /     3.211556012657675e+02
+iteration / theta/ error:   89 /     56254.48424 /     3.176995460623849e+02
+iteration / theta/ error:   90 /     56258.05347 /     3.143148595462911e+02
+iteration / theta/ error:   91 /     56261.54701 /     3.109992153025465e+02
+iteration / theta/ error:   92 /     56264.96720 /     3.077503920422566e+02
+iteration / theta/ error:   93 /     56268.31627 /     3.045662677612696e+02
+iteration / theta/ error:   94 /     56271.59637 /     3.014448142739039e+02
+iteration / theta/ error:   95 /     56274.80955 /     2.983840920944858e+02
+iteration / theta/ error:   96 /     56277.95778 /     2.953822456416966e+02
+iteration / theta/ error:   97 /     56281.04295 /     2.924374987427180e+02
+iteration / theta/ error:   98 /     56284.06688 /     2.895481504160207e+02
+iteration / theta/ error:   99 /     56287.03133 /     2.867125709132881e+02
+iteration / theta/ error:  100 /     56289.93798 /     2.839291980025261e+02
+iteration / theta/ error:  101 /     56292.78843 /     2.811965334757534e+02
+iteration / theta/ error:  102 /     56295.58426 /     2.785131398659924e+02
+iteration / theta/ error:  103 /     56298.32696 /     2.758776373594067e+02
+iteration / theta/ error:  104 /     56301.01797 /     2.732887008895199e+02
+iteration / theta/ error:  105 /     56303.65869 /     2.707450574014222e+02
+iteration / theta/ error:  106 /     56306.25045 /     2.682454832747592e+02
+iteration / theta/ error:  107 /     56308.79456 /     2.657888018951423e+02
+iteration / theta/ error:  108 /     56311.29227 /     2.633738813643457e+02
+iteration / theta/ error:  109 /     56313.74477 /     2.609996323403842e+02
+iteration / theta/ error:  110 /     56316.15323 /     2.586650059991692e+02
+iteration / theta/ error:  111 /     56318.51878 /     2.563689921100665e+02
+iteration / theta/ error:  112 /     56320.84251 /     2.541106172181906e+02
+iteration / theta/ error:  113 /     56323.12546 /     2.518889429267826e+02
+iteration / theta/ error:  114 /     56325.36864 /     2.497030642734885e+02
+iteration / theta/ error:  115 /     56327.57305 /     2.475521081947623e+02
+iteration / theta/ error:  116 /     56329.73962 /     2.454352320730304e+02
+iteration / theta/ error:  117 /     56331.86929 /     2.433516223615974e+02
+iteration / theta/ error:  118 /     56333.96293 /     2.413004932826338e+02
+iteration / theta/ error:  119 /     56336.02142 /     2.392810855938766e+02
+iteration / theta/ error:  120 /     56338.04558 /     2.372926654199699e+02
+iteration / theta/ error:  121 /     56340.03622 /     2.353345231446467e+02
+iteration / theta/ error:  122 /     56341.99414 /     2.334059723601898e+02
+iteration / theta/ error:  123 /     56343.92009 /     2.315063488708466e+02
+iteration / theta/ error:  124 /     56345.81480 /     2.296350097470845e+02
+iteration / theta/ error:  125 /     56347.67899 /     2.277913324277777e+02
+iteration / theta/ error:  126 /     56349.51336 /     2.259747138675800e+02
+iteration / theta/ error:  127 /     56351.31858 /     2.241845697269517e+02
+iteration / theta/ error:  128 /     56353.09530 /     2.224203336024134e+02
+iteration / theta/ error:  129 /     56354.84416 /     2.206814562947977e+02
+iteration / theta/ error:  130 /     56356.56576 /     2.189674051133788e+02
+iteration / theta/ error:  131 /     56358.26072 /     2.172776632139045e+02
+iteration / theta/ error:  132 /     56359.92962 /     2.156117289686618e+02
+iteration / theta/ error:  133 /     56361.57301 /     2.139691153668328e+02
+iteration / theta/ error:  134 /     56363.19145 /     2.123493494434987e+02
+iteration / theta/ error:  135 /     56364.78547 /     2.107519717357431e+02
+iteration / theta/ error:  136 /     56366.35559 /     2.091765357644026e+02
+iteration / theta/ error:  137 /     56367.90232 /     2.076226075400975e+02
+iteration / theta/ error:  138 /     56369.42615 /     2.060897650922518e+02
+iteration / theta/ error:  139 /     56370.92755 /     2.045775980198970e+02
+iteration / theta/ error:  140 /     56372.40700 /     2.030857070631077e+02
+iteration / theta/ error:  141 /     56373.86494 /     2.016137036939980e+02
+iteration / theta/ error:  142 /     56375.30182 /     2.001612097262713e+02
+iteration / theta/ error:  143 /     56376.71806 /     1.987278569423442e+02
+iteration / theta/ error:  144 /     56378.11409 /     1.973132867371715e+02
+iteration / theta/ error:  145 /     56379.49031 /     1.959171497778920e+02
+iteration / theta/ error:  146 /     56380.84712 /     1.945391056785130e+02
+iteration / theta/ error:  147 /     56382.18491 /     1.931788226888607e+02
+iteration / theta/ error:  148 /     56383.50404 /     1.918359773970832e+02
+iteration / theta/ error:  149 /     56384.80490 /     1.905102544450333e+02
+iteration / theta/ error:  150 /     56386.08784 /     1.892013462558808e+02
+iteration / theta/ error:  151 /     56387.35321 /     1.879089527733580e+02
+iteration / theta/ error:  152 /     56388.60134 /     1.866327812120594e+02
+iteration / theta/ error:  153 /     56389.83258 /     1.853725458182627e+02
+iteration / theta/ error:  154 /     56391.04724 /     1.841279676407427e+02
+iteration / theta/ error:  155 /     56392.24564 /     1.828987743111136e+02
+iteration / theta/ error:  156 /     56393.42809 /     1.816846998332237e+02
+iteration / theta/ error:  157 /     56394.59490 /     1.804854843811758e+02
+iteration / theta/ error:  158 /     56395.74635 /     1.793008741055595e+02
+iteration / theta/ error:  159 /     56396.88273 /     1.781306209475082e+02
+iteration / theta/ error:  160 /     56398.00433 /     1.769744824602024e+02
+iteration / theta/ error:  161 /     56399.11141 /     1.758322216374824e+02
+iteration / theta/ error:  162 /     56400.20425 /     1.747036067492248e+02
+iteration / theta/ error:  163 /     56401.28309 /     1.735884111831743e+02
+iteration / theta/ error:  164 /     56402.34821 /     1.724864132929330e+02
+iteration / theta/ error:  165 /     56403.39985 /     1.713973962518193e+02
+iteration / theta/ error:  166 /     56404.43825 /     1.703211479123303e+02
+iteration / theta/ error:  167 /     56405.46364 /     1.692574606709506e+02
+iteration / theta/ error:  168 /     56406.47627 /     1.682061313380662e+02
+iteration / theta/ error:  169 /     56407.47636 /     1.671669610127497e+02
+iteration / theta/ error:  170 /     56408.46412 /     1.661397549622055e+02
+iteration / theta/ error:  171 /     56409.43979 /     1.651243225056576e+02
+iteration / theta/ error:  172 /     56410.40356 /     1.641204769024866e+02
+iteration / theta/ error:  173 /     56411.35565 /     1.631280352444327e+02
+iteration / theta/ error:  174 /     56412.29626 /     1.621468183516780e+02
+iteration / theta/ error:  175 /     56413.22558 /     1.611766506726429e+02
+iteration / theta/ error:  176 /     56414.14382 /     1.602173601873349e+02
+iteration / theta/ error:  177 /     56415.05116 /     1.592687783140929e+02
+iteration / theta/ error:  178 /     56415.94779 /     1.583307398195886e+02
+iteration / theta/ error:  179 /     56416.83389 /     1.574030827319353e+02
+iteration / theta/ error:  180 /     56417.70963 /     1.564856482567798e+02
+iteration / theta/ error:  181 /     56418.57519 /     1.555782806962484e+02
+iteration / theta/ error:  182 /     56419.43075 /     1.546808273706266e+02
+iteration / theta/ error:  183 /     56420.27646 /     1.537931385426574e+02
+iteration / theta/ error:  184 /     56421.11250 /     1.529150673443539e+02
+iteration / theta/ error:  185 /     56421.93901 /     1.520464697062177e+02
+iteration / theta/ error:  186 /     56422.75616 /     1.511872042887623e+02
+iteration / theta/ error:  187 /     56423.56410 /     1.503371324162548e+02
+iteration / theta/ error:  188 /     56424.36299 /     1.494961180125788e+02
+iteration / theta/ error:  189 /     56425.15295 /     1.486640275391410e+02
+iteration / theta/ error:  190 /     56425.93415 /     1.478407299347231e+02
+iteration / theta/ error:  191 /     56426.70672 /     1.470260965572277e+02
+iteration / theta/ error:  192 /     56427.47080 /     1.462200011272137e+02
+iteration / theta/ error:  193 /     56428.22653 /     1.454223196731766e+02
+iteration / theta/ error:  194 /     56428.97403 /     1.446329304784867e+02
+iteration / theta/ error:  195 /     56429.71344 /     1.438517140299326e+02
+iteration / theta/ error:  196 /     56430.44488 /     1.430785529678009e+02
+iteration / theta/ error:  197 /     56431.16849 /     1.423133320374382e+02
+iteration / theta/ error:  198 /     56431.88437 /     1.415559380422365e+02
+iteration / theta/ error:  199 /     56432.59265 /     1.408062597979865e+02
+iteration / theta/ error:  200 /     56433.29346 /     1.400641880885525e+02
+iteration / theta/ error:  201 /     56433.98689 /     1.393296156228137e+02
+iteration / theta/ error:  202 /     56434.67307 /     1.386024369928334e+02
+iteration / theta/ error:  203 /     56435.35211 /     1.378825486331950e+02
+iteration / theta/ error:  204 /     56436.02411 /     1.371698487814854e+02
+iteration / theta/ error:  205 /     56436.68919 /     1.364642374398624e+02
+iteration / theta/ error:  206 /     56437.34743 /     1.357656163376799e+02
+iteration / theta/ error:  207 /     56437.99896 /     1.350738888951298e+02
+iteration / theta/ error:  208 /     56438.64387 /     1.343889601878630e+02
+iteration / theta/ error:  209 /     56439.28225 /     1.337107369125566e+02
+iteration / theta/ error:  210 /     56439.91421 /     1.330391273533951e+02
+iteration / theta/ error:  211 /     56440.53983 /     1.323740413494325e+02
+iteration / theta/ error:  212 /     56441.15921 /     1.317153902628056e+02
+iteration / theta/ error:  213 /     56441.77245 /     1.310630869477665e+02
+iteration / theta/ error:  214 /     56442.37963 /     1.304170457205178e+02
+iteration / theta/ error:  215 /     56442.98083 /     1.297771823298024e+02
+iteration / theta/ error:  216 /     56443.57616 /     1.291434139282481e+02
+iteration / theta/ error:  217 /     56444.16568 /     1.285156590444238e+02
+iteration / theta/ error:  218 /     56444.74949 /     1.278938375555878e+02
+iteration / theta/ error:  219 /     56445.32766 /     1.272778706611119e+02
+iteration / theta/ error:  220 /     56445.90027 /     1.266676808565545e+02
+iteration / theta/ error:  221 /     56446.46741 /     1.260631919083626e+02
+iteration / theta/ error:  222 /     56447.02915 /     1.254643288291793e+02
+iteration / theta/ error:  223 /     56447.58557 /     1.248710178537503e+02
+iteration / theta/ error:  224 /     56448.13673 /     1.242831864153909e+02
+iteration / theta/ error:  225 /     56448.68272 /     1.237007631230186e+02
+iteration / theta/ error:  226 /     56449.22361 /     1.231236777387133e+02
+iteration / theta/ error:  227 /     56449.75946 /     1.225518611558018e+02
+iteration / theta/ error:  228 /     56450.29034 /     1.219852453774519e+02
+iteration / theta/ error:  229 /     56450.81633 /     1.214237634957478e+02
+iteration / theta/ error:  230 /     56451.33749 /     1.208673496712496e+02
+iteration / theta/ error:  231 /     56451.85388 /     1.203159391130069e+02
+iteration / theta/ error:  232 /     56452.36557 /     1.197694680590259e+02
+iteration / theta/ error:  233 /     56452.87263 /     1.192278737571729e+02
+iteration / theta/ error:  234 /     56453.37511 /     1.186910944464925e+02
+iteration / theta/ error:  235 /     56453.87307 /     1.181590693389447e+02
+iteration / theta/ error:  236 /     56454.36659 /     1.176317386015399e+02
+iteration / theta/ error:  237 /     56454.85570 /     1.171090433388566e+02
+iteration / theta/ error:  238 /     56455.34048 /     1.165909255759454e+02
+iteration / theta/ error:  239 /     56455.82099 /     1.160773282415915e+02
+iteration / theta/ error:  240 /     56456.29726 /     1.155681951519382e+02
+iteration / theta/ error:  241 /     56456.76937 /     1.150634709944608e+02
+iteration / theta/ error:  242 /     56457.23737 /     1.145631013122723e+02
+iteration / theta/ error:  243 /     56457.70130 /     1.140670324887631e+02
+iteration / theta/ error:  244 /     56458.16123 /     1.135752117325597e+02
+iteration / theta/ error:  245 /     56458.61720 /     1.130875870627962e+02
+iteration / theta/ error:  246 /     56459.06926 /     1.126041072946886e+02
+iteration / theta/ error:  247 /     56459.51747 /     1.121247220254078e+02
+iteration / theta/ error:  248 /     56459.96187 /     1.116493816202377e+02
+iteration / theta/ error:  249 /     56460.40250 /     1.111780371990202e+02
+iteration / theta/ error:  250 /     56460.83943 /     1.107106406228696e+02
+iteration / theta/ error:  251 /     56461.27269 /     1.102471444811587e+02
+iteration / theta/ error:  252 /     56461.70233 /     1.097875020787613e+02
+iteration / theta/ error:  253 /     56462.12840 /     1.093316674235563e+02
+iteration / theta/ error:  254 /     56462.55094 /     1.088795952141720e+02
+iteration / theta/ error:  255 /     56462.96999 /     1.084312408279809e+02
+iteration / theta/ error:  256 /     56463.38559 /     1.079865603093253e+02
+iteration / theta/ error:  257 /     56463.79780 /     1.075455103579780e+02
+iteration / theta/ error:  258 /     56464.20664 /     1.071080483178254e+02
+iteration / theta/ error:  259 /     56464.61217 /     1.066741321657746e+02
+iteration / theta/ error:  260 /     56465.01441 /     1.062437205008737e+02
+iteration / theta/ error:  261 /     56465.41342 /     1.058167725336398e+02
+iteration / theta/ error:  262 /     56465.80923 /     1.053932480756017e+02
+iteration / theta/ error:  263 /     56466.20188 /     1.049731075290301e+02
+iteration / theta/ error:  264 /     56466.59140 /     1.045563118768774e+02
+iteration / theta/ error:  265 /     56466.97784 /     1.041428226728984e+02
+iteration / theta/ error:  266 /     56467.36122 /     1.037326020319675e+02
+iteration / theta/ error:  267 /     56467.74159 /     1.033256126205730e+02
+iteration / theta/ error:  268 /     56468.11899 /     1.029218176474952e+02
+iteration / theta/ error:  269 /     56468.49344 /     1.025211808546560e+02
+iteration / theta/ error:  270 /     56468.86498 /     1.021236665081454e+02
+iteration / theta/ error:  271 /     56469.23365 /     1.017292393894099e+02
+iteration / theta/ error:  272 /     56469.59947 /     1.013378647866117e+02
+iteration / theta/ error:  273 /     56469.96248 /     1.009495084861419e+02
+iteration / theta/ error:  274 /     56470.32272 /     1.005641367642972e+02
+iteration / theta/ error:  275 /     56470.68022 /     1.001817163791091e+02
+iteration / theta/ error:  276 /     56471.03500 /     9.980221456232178e+01
+iteration / theta/ error:  277 /     56471.38709 /     9.942559901151860e+01
+iteration / theta/ error:  278 /     56471.73654 /     9.905183788239633e+01
+iteration / theta/ error:  279 /     56472.08336 /     9.868089978117570e+01
+iteration / theta/ error:  280 /     56472.42759 /     9.831275375715661e+01
+iteration / theta/ error:  281 /     56472.76926 /     9.794736929540458e+01
+iteration / theta/ error:  282 /     56473.10839 /     9.758471630957156e+01
+iteration / theta/ error:  283 /     56473.44502 /     9.722476513484973e+01
+iteration / theta/ error:  284 /     56473.77917 /     9.686748652104981e+01
+iteration / theta/ error:  285 /     56474.11087 /     9.651285162580568e+01
+iteration / theta/ error:  286 /     56474.44014 /     9.616083200790413e+01
+iteration / theta/ error:  287 /     56474.76702 /     9.581139962072814e+01
+iteration / theta/ error:  288 /     56475.09152 /     9.546452680582773e+01
+iteration / theta/ error:  289 /     56475.41368 /     9.512018628659879e+01
+iteration / theta/ error:  290 /     56475.73352 /     9.477835116207636e+01
+iteration / theta/ error:  291 /     56476.05107 /     9.443899490084408e+01
+iteration / theta/ error:  292 /     56476.36635 /     9.410209133504479e+01
+iteration / theta/ error:  293 /     56476.67938 /     9.376761465450427e+01
+iteration / theta/ error:  294 /     56476.99019 /     9.343553940095519e+01
+iteration / theta/ error:  295 /     56477.29880 /     9.310584046236907e+01
+iteration / theta/ error:  296 /     56477.60524 /     9.277849306737896e+01
+iteration / theta/ error:  297 /     56477.90953 /     9.245347277981516e+01
+iteration / theta/ error:  298 /     56478.21169 /     9.213075549332710e+01
+iteration / theta/ error:  299 /     56478.51174 /     9.181031742609815e+01
+Power method: NOT converged in 300 iteration(s) to largest absolute eigenvalue theta = 56478.511744 in 22.162523 second(s) time.
+### 32, 56569, 300, 56478.511744, 22.162523 ###
