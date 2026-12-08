@@ -2,7 +2,7 @@
 
 This repository documents my practical work for the **High-Performance Computing Course (Fall 2026)** at USI. It contains my project reports and modified source code.
 
-The projects were run on the **Bre HPC cluster at [CSCS](https://www.cscs.ch/) (Swiss National Supercomputing Center)**, where I gained hands-on experience working directly with compute nodes.
+The projects were run on the **Bre HPC cluster at [CSCS](https://www.cscs.ch/) (Swiss National Supercomputing Center)**.
 
 The Bre Cluster is a Linux based HPC environment and it uses Slurm for job scheduling. With it I wrote batch scripts, allocated computational resources, managed jobs, configured software environments through the module system, and executed applications across multiple compute nodes.
 
