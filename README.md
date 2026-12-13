@@ -12,7 +12,7 @@ Throughout the course, I gained practical experience in both shared-memory paral
 
 The original skeleton source code was written by **Olaf Schenk** and **Aryan Eftekhari** and provided as part of the HPC course at USI.
 
-My contributions have been to complete, modify, parallelize and optimize the code I was provided with. I then optimized the performance experiments on the HPC cluster and then analyzed the results and documented my work in the individual project reports. The original code is not presented as my own work.
+My contributions have been to complete, modify, parallelize and optimize the code I was provided with. I then optimized the performance experiments on the HPC cluster and then analyzed the results and documented my work in the individual project reports. **The original code is not presented as my own work.**
 
 ## HPC Skills and Technologies
 
