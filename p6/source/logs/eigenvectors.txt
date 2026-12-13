@@ -1,0 +1,62 @@
+Bench_eigen_plot
+
+Processing airfoil1
+Vertices: 4253
+lambda1 = 3.879595128091e-16
+lambda2 = 1.847930279516e-03
+lambda3 = 4.443899727369e-03
+Eigenpair residual: 3.795e-15
+Partition sizes: 2127 and 2126
+Spectral edge cut: 132
+Mean of v1: 0.01533389
+Standard deviation of v1: 4.329e-16
+Expected constant: 0.01533389
+Saved airfoil1_eigenvectors.png
+
+Processing mesh3e1
+Vertices: 289
+lambda1 = -1.761487599528e-16
+lambda2 = 3.405380063220e-02
+lambda3 = 3.405380063220e-02
+Eigenpair residual: 2.032e-15
+Partition sizes: 145 and 144
+Spectral edge cut: 28
+Saved mesh3e1_fiedler_projection.png
+Saved mesh3e1_spectral_drawing.png
+
+Processing barth4
+Vertices: 6019
+lambda1 = 4.103425701985e-16
+lambda2 = 1.767920809023e-03
+lambda3 = 5.014051175828e-03
+Eigenpair residual: 6.295e-14
+Partition sizes: 3010 and 3009
+Spectral edge cut: 127
+Saved barth4_fiedler_projection.png
+Saved barth4_spectral_drawing.png
+
+Processing 3elt
+Vertices: 4720
+lambda1 = 3.797473166272e-16
+lambda2 = 2.282928518102e-03
+lambda3 = 5.218281525555e-03
+Eigenpair residual: 3.679e-15
+Partition sizes: 2360 and 2360
+Spectral edge cut: 117
+Saved 3elt_fiedler_projection.png
+Saved 3elt_spectral_drawing.png
+
+Processing crack
+Vertices: 10240
+lambda1 = -4.571165765788e-16
+lambda2 = 1.477804713903e-03
+lambda3 = 2.242493075389e-03
+Eigenpair residual: 3.203e-15
+Partition sizes: 5120 and 5120
+Spectral edge cut: 233
+Saved crack_fiedler_projection.png
+[Warning: Hardware-accelerated graphics is unavailable. Displaying fewer markers to preserve interactivity.] 
+Saved crack_spectral_drawing.png
+
+Eigenvector benchmark completed successfully.
+diary off

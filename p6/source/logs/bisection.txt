@@ -1,0 +1,674 @@
+
+Bench_bisection
+          *********************************************
+          ***      Graph bisection benchmark        ***
+          *********************************************
+ 
+ Load and bisect sample meshes with coordinates.
+ 
+  Name         Size            Bytes  Class     Attributes
+
+  picture      1x1                 8  double              
+
+ 
+ Small mesh with 48 nodes and 129 edges.
+ 
+load mesh1e1.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 1:
+Coordinate: 18
+METIS:      17
+Spectral:   18
+Inertial:   19
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Small mesh with 306 nodes and 856 edges.
+ 
+load mesh2e1.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 2:
+Coordinate: 37
+METIS:      37
+Spectral:   39
+Inertial:   47
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Small mesh with 289 nodes and 544 edges.
+ 
+load mesh3e1.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 3:
+Coordinate: 19
+METIS:      19
+Spectral:   30
+Inertial:   19
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Small mesh with 289 nodes and 544 edges.
+ 
+load mesh3em5.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 4:
+Coordinate: 19
+METIS:      19
+Spectral:   30
+Inertial:   19
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 4253 nodes and 10162 edges.
+ 
+load airfoil1.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 5:
+Coordinate: 94
+METIS:      81
+Spectral:   132
+Inertial:   94
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 615 nodes and 864 edges.
+ 
+load netz4504_dual.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 6:
+Coordinate: 25
+METIS:      20
+Spectral:   23
+Inertial:   30
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 1306 nodes and 1350 edges.
+ 
+load stufe.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 7:
+Coordinate: 16
+METIS:      35
+Spectral:   16
+Inertial:   16
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 4720 nodes and 11362 edges.
+ 
+load 3elt.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 8:
+Coordinate: 172
+METIS:      121
+Spectral:   117
+Inertial:   209
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 6019 nodes and 17473 edges.
+ 
+load barth4.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 9:
+Coordinate: 206
+METIS:      111
+Spectral:   127
+Inertial:   194
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 5981 nodes and 4862 edges.
+ 
+load ukerbe1.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 10:
+Coordinate: 32
+METIS:      33
+Spectral:   32
+Inertial:   28
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+ 
+ Structural graph with 10240 nodes and 25260 edges.
+ 
+load crack.mat;
+ 
+ 
+          *********************************************
+          ***        Various Bisection Methods      *** 
+          *********************************************
+ 
+ 
+Plot the corresponding graph.
+  
+ Hit space to continue ...
+ 1. Coordinate bisection of a mesh returns a list of the vertices 
+ on one side of a partition obtained by bisection                 
+ perpendicular to a coordinate axis.  We try every                
+ coordinate axis and return the best cut. Input W is              
+ the adjacency matrix of the mesh; each row of xy is              
+ the coordinates of a point in d-space.                           
+Space to continue ...
+ 
+ 2. A multilevel method from the "Metis 5.0.2" package.
+ This will only work if you have Metis and its Matlab interface.
+  
+  
+ Hit space to continue ...
+ 
+ 3. Spectral partitioning, which uses the second eigenvector of
+ the Laplacian matrix of the graph, also known as the "Fiedler vector".
+  
+ 
+ HPC Lab at USI:   
+ Implement spectral bisection
+ 
+  
+ Hit space to continue ...
+ 
+ 4. Inertial partitioning, which uses the coordinates to find
+ a separating line in the plane.
+  
+ 
+ HPC Lab at USI:   
+ Implement inertial bisection
+ 
+
+Bisection results for mesh 11:
+Coordinate: 353
+METIS:      193
+Spectral:   233
+Inertial:   377
+  
+ Hit space to continue ...
+ 
+          ************************************************
+          ***        Bisection Benchmark             *** 
+          ***        D.P. & O.S. for HPC, USI Lugano *** 
+          ************************************************
+ 
+ 
+
+diary off

@@ -1,0 +1,77 @@
+[cut_recursive,cut_kway] = Bench_metis(1);
+
+METIS partitioning benchmark
+
+Graph: Luxembourg
+Vertices: 114599
+Edges: 119666
+  Partitions    Recursive        K-way
+          16          189          183
+          32          297          267
+Saved Luxembourg_Recursive_32.png
+Saved Luxembourg_Kway_32.png
+
+Graph: usroads-48
+Vertices: 126146
+Edges: 161950
+  Partitions    Recursive        K-way
+          16          635          587
+          32          996          993
+Saved usroads-48_Recursive_32.png
+Saved usroads-48_Kway_32.png
+
+Graph: Greece
+Vertices: 3117
+Edges: 7805
+  Partitions    Recursive        K-way
+          16          294          303
+          32          500          481
+
+Graph: Switzerland
+Vertices: 4468
+Edges: 12734
+  Partitions    Recursive        K-way
+          16          699          702
+          32         1065         1065
+
+Graph: Vietnam
+Vertices: 4031
+Edges: 9843
+  Partitions    Recursive        K-way
+          16          273          221
+          32          457          429
+
+Graph: Norway
+Vertices: 9935
+Edges: 23682
+  Partitions    Recursive        K-way
+          16          267          250
+          32          494          453
+
+Graph: Russia
+Vertices: 40527
+Edges: 99026
+  Partitions    Recursive        K-way
+          16          573          559
+          32          964          950
+Saved Russia_Recursive_32.png
+Saved Russia_Kway_32.png
+
+Recursive bisection results:
+    Partitions    Luxembourg    usroads_48    Greece    Switzerland    Vietnam    Norway    Russia
+    __________    __________    __________    ______    ___________    _______    ______    ______
+
+        16           189           635         294          699          273       267       573  
+        32           297           996         500         1065          457       494       964  
+
+
+Direct k-way partitioning results:
+    Partitions    Luxembourg    usroads_48    Greece    Switzerland    Vietnam    Norway    Russia
+    __________    __________    __________    ______    ___________    _______    ______    ______
+
+        16           183           587         303          702          221       250       559  
+        32           267           993         481         1065          429       453       950  
+
+
+METIS benchmark completed successfully.
+diary off
